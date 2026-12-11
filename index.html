@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RMSC6003 Final 溫習手冊</title>
+<meta name="claude:search" content="An interactive final-exam revision handbook for a course on risk management in financial institutions, organised in tabs by lecture week. Each tab explains key English terms in Chinese, summarises the lecture, and links the likely exam questions with model answers that open on click. It also has a self-test list with a mastered tracker, a searchable glossary, a must-know numbers sheet and a switch between Traditional and Simplified Chinese.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;600&family=Noto+Sans+HK:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a weekly-paper study supplement — calm, exact, exam-focused.
+   IDEA: a newspaper's "briefing" pull-out: one section per lecture, red tab, ruled panels.
+   PICTURE: the exam map — every chapter as a row with its exam questions as clickable chips.
+   COLOUR/TYPE: white, ink #121212, red #e3120b, slate #2e6f8e, pale #e3ecf0; Source Serif 4 + Inter + Noto Sans SC.
+   LAYOUT: sticky tab row, one pane at a time, panels divided by rules; Q&A as fold-out cards. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e9eef1);--mut:light-dark(#55606a,#9fb0ba);--red:light-dark(#e3120b,#ff5a4f);--sl:light-dark(#2e6f8e,#7cc0dd);--pan:light-dark(#e3ecf0,#18262e);--rule:light-dark(#cfd8dd,#2a3a44);--ok:light-dark(#1d7a46,#5fd08f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"Noto Sans HK",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4","Noto Sans HK",Georgia,serif;line-height:1.15;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:21px;margin-top:1.6em;padding-top:.6em;border-top:1px solid var(--rule)}
+h4{font-size:14px;margin:1em 0 .3em;color:var(--sl)}
+.band{padding:clamp(22px,3.5vw,48px) max(5vw,16px);max-width:1240px;margin:0 auto}
+p{margin:.4em 0 .8em;max-width:75ch}ul,ol{padding-left:1.3em;margin:.3em 0 .9em}li{margin:.15em 0}
+b.en,.en{font-weight:600}
+.k{color:var(--red);font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:.6em 0 1em}th,td{border-bottom:1px solid var(--rule);padding:7px 9px;vertical-align:top;text-align:left}th{font-size:13px;color:var(--mut);font-weight:600}
+.panel{background:var(--pan);padding:16px 18px;margin:1em 0;border-radius:2px}
+.tip{border-left:3px solid var(--red);padding:6px 12px;background:var(--pan);margin:.8em 0}
+:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header.top{border-bottom:1px solid var(--rule)}
+.tab0{display:inline-block;background:var(--red);color:#fff;font:600 13px Inter,sans-serif;padding:3px 10px;margin-bottom:12px}
+header h1{font-size:clamp(32px,5vw,50px);margin:0 0 .25em}
+.meta{color:var(--mut);margin:0}
+.prog{display:flex;gap:12px;align-items:center;margin-top:14px;flex-wrap:wrap}
+.bar{flex:1 1 220px;height:10px;background:var(--pan);position:relative}.bar i{position:absolute;inset:0 auto 0 0;background:var(--ok);width:0}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav.tabs .in{display:flex;gap:2px;overflow-x:auto;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+nav.tabs a{flex:none;padding:12px 12px;min-height:44px;color:var(--ink);text-decoration:none;font-size:15px;border-bottom:3px solid transparent;white-space:nowrap}
+nav.tabs a.on{border-color:var(--red);font-weight:600}
+nav.tabs a small{color:var(--mut);font-size:12px;margin-left:4px}
+</style>
+<header class="top"><div class="band">
+<div class="topr"><span class="tab0">RMSC6003 · Final</span><span class="lang" aria-label="文字切換"><a id="lgTC" href="index.html">繁體（香港）</a><a id="lgSC" href="sc.html">簡體</a></span></div>
+<h1>Risk Management in Financial Institutions — 期末溫習手冊</h1>
+<p class="meta">覆蓋 W1–W10 課件（W5 為 presentation，無講義）· 已對照 final folder 裏的 29 道 <i>Potential questions 2026-27</i> · 筆試佔總分 50%，12 Dec 課堂時間</p>
+<div class="prog"><span id="pt">已掌握 0 / 29</span><div class="bar"><i id="pb"></i></div></div>
+</div></header>
+
+<style>
+.h3en{display:block;font:600 14px Inter,sans-serif;color:var(--sl);margin-top:4px}
+.ensum{border-left:3px solid var(--sl);padding:8px 14px;background:var(--pan);max-width:none;font-size:15px}
+details.ref{margin:12px 0;border:1px dashed var(--rule)}details.ref summary{cursor:pointer;padding:10px 12px;min-height:44px;font-weight:600;font-size:14px;color:var(--mut)}
+.refbody{padding:0 14px 8px;font-size:15px}.refbody p{margin:.3em 0}.refnote{margin:0 14px 8px;padding:8px 12px;background:var(--pan);border-left:3px solid var(--red);font-size:14px}
+.topr{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.topr .tab0{margin:0}
+.lang{display:flex;border:1px solid var(--ink)}.lang a{display:inline-flex;align-items:center;padding:8px 14px;min-height:44px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}.lang a.cur{background:var(--ink);color:var(--bg)}
+header h1{margin-top:12px}
+</style>
+<nav class="tabs" aria-label="章節"><div class="in" id="tabs">
+<a href="#overview">總覽</a><a href="#w1">W1 <small>基礎</small></a><a href="#w2">W2 <small>銀行與ERM</small></a><a href="#w3">W3 <small>信用評級</small></a><a href="#w4">W4 <small>授信與監控</small></a><a href="#w6">W6 <small>金融產品</small></a><a href="#w7">W7 <small>市場風險</small></a><a href="#w8">W8 <small>CCR/CVA</small></a><a href="#w9">W9 <small>流動性/利率</small></a><a href="#w10">W10 <small>操作風險/資本</small></a><a href="#quiz">29題自測</a><a href="#gloss">術語表</a>
+</div></nav>
+
+<style>
+.pane{display:block}.js .pane{display:none}.js .pane.on{display:block}
+.map{display:grid;gap:0;border-top:2px solid var(--ink)}
+.mrow{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:center}
+.mrow a.ch{color:var(--ink);text-decoration:none;font-weight:600}.mrow a.ch span{display:block;font-weight:400;color:var(--mut);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;min-height:36px;padding:4px 10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);text-decoration:none;font-size:14px;border-radius:18px}
+.chip.done{background:var(--ok);border-color:var(--ok);color:#fff}
+.chip:hover{border-color:var(--red)}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 28px}
+.nums div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--rule);padding:7px 0;font-size:15px}
+.nums b{white-space:nowrap;color:var(--red)}
+@media(max-width:600px){.mrow{grid-template-columns:1fr}}
+</style>
+<main>
+<section class="pane band" id="p-overview">
+<h2>考點地圖：29 道題分別來自哪一講</h2>
+<p>點擊題號直接跳到那一章的答案卡。綠色 = 你已勾選"已掌握"（只保存在這個瀏覽器裏）。考試時題目很可能就是這 29 題原樣出現，所以每張卡都給了<b>可以直接寫在試卷上的英文答案</b>，再配中文解釋幫你理解。</p>
+<div class="map" id="map"></div>
+
+<h3>答題策略 <span class="h3en">How to answer</span></h3>
+<ul>
+<li>題目多是 "define / explain / list / differences"。答法：<b>一句定義 → 3–5 個要點 → 一個例子</b>。例子是拉分點（Northern Rock、AIG、Archegos、SVB、Kerviel 都是課上的例子）。</li>
+<li>"List" 類題（7 categories、9 elements of structuring、5Cs、3 parameters）必須<b>數量寫對</b>，名字用課件原詞。</li>
+<li>"Differences" 類題（Forward vs Futures、Market vs Funding liquidity、CAR vs CET1）最好畫一個小表格對比。</li>
+<li>有公式的一定寫公式：ECL = PD × EAD × LGD；DSCR = CFADS / Debt service；LCR = HQLA / 30-day net outflows；NSFR = ASF / RSF；CAR = Capital / RWA。</li>
+</ul>
+
+<h3>考前必背數字 <span class="h3en">Must-know numbers</span></h3>
+<div class="nums">
+<div><span>CET1 最低</span><b>4.5%</b></div><div><span>Tier 1 最低</span><b>6%</b></div><div><span>Total CAR 最低</span><b>8%</b></div>
+<div><span>Capital conservation buffer (CET1)</span><b>2.5% → CET1 7%</b></div><div><span>CAR + 緩衝</span><b>10.5%</b></div><div><span>Countercyclical buffer</span><b>0–2.5%</b></div>
+<div><span>Tier 1 leverage ratio (Basel III)</span><b>≥ 3%</b></div><div><span>LCR / NSFR 最低</span><b>100%</b></div><div><span>LCR 期限 / NSFR 期限</span><b>30 天 / 1 年</b></div>
+<div><span>HQLA Level 2 / 2B 上限</span><b>40% / 15%</b></div><div><span>Level 2A 計入比例</span><b>85%</b></div><div><span>HK LMR (Cat.2) / CFR</span><b>25% / 75%</b></div>
+<div><span>監管資本置信度 (UL)</span><b>99.9%</b></div><div><span>FRTB Expected Shortfall</span><b>97.5%</b></div><div><span>FRTB liquidity horizon</span><b>10–120 天</b></div>
+<div><span>VaR 回測 (99%, 250天) 綠/黃/紅</span><b>0–4 / 5–9 / ≥10</b></div><div><span>內部 VaR 指標</span><b>10天 99%</b></div><div><span>IRRBB outlier test</span><b>ΔEVE &gt; 15% Tier 1</b></div>
+<div><span>BIA 操作風險資本</span><b>15% × 3年平均GI</b></div><div><span>TSA 業務線系數</span><b>12% / 15% / 18%</b></div><div><span>AMA 置信度</span><b>99.9%</b></div>
+<div><span>HK 存款保障 DPS</span><b>HK$800,000</b></div><div><span>Altman Z 安全 / 危險</span><b>&gt;3.0 / &lt;1.8</b></div><div><span>DSCR 常見門檻</span><b>1.2x–1.5x</b></div>
+<div><span>Big Three 評級市場份額</span><b>≈94%</b></div><div><span>CDS 最常見期限</span><b>5 年</b></div><div><span>IRS 清算比例 (2025)</span><b>86.6%</b></div>
+</div>
+</section>
+
+<style>
+.lead{font-size:18px;color:var(--mut);max-width:75ch}
+.qlink{display:flex;flex-wrap:wrap;gap:6px;margin:.4em 0 1.2em}
+details.q{border:1px solid var(--rule);border-left:4px solid var(--sl);margin:12px 0;background:var(--bg)}
+details.q[open]{border-left-color:var(--red)}
+details.q summary{cursor:pointer;padding:12px 14px;list-style:none;display:flex;gap:10px;align-items:baseline;min-height:44px}
+details.q summary::-webkit-details-marker{display:none}
+.qn{font:700 15px Inter,sans-serif;color:var(--red);flex:none}.qt{font-weight:600}
+.qs{margin-left:auto;font-size:13px;color:var(--mut);flex:none}
+details.q.mast{border-left-color:var(--ok)}details.q.mast .qs{color:var(--ok)}
+.ans{padding:0 16px 14px}
+.ans .ex{background:var(--pan);padding:10px 14px}
+.ans .zh{border-left:3px solid var(--sl);padding-left:12px}
+label.okc{display:inline-flex;gap:8px;align-items:center;min-height:44px;cursor:pointer;font-weight:600}
+label.okc input{width:20px;height:20px}
+.terms td:first-child{width:34%}
+</style>
+
+<!-- ======================= W1 ======================= -->
+<section class="pane band" id="p-w1">
+<h2>W1 · Foundations of Risk Management</h2>
+<p class="ensum"><b>In English · </b>Risk is the effect of uncertainty on objectives (ISO 31000). The Risk department has two goals: preserve solvency (risk vs capital) and create value (risk vs return). Banks face credit, liquidity, interest rate, market, operational, strategic and reputational risk, and differ from other firms through leverage, maturity mismatch, size and systemic importance, which justifies deposit insurance and intense regulation.</p>
+<p class="lead">這一講回答三個問題：甚麼是 risk？甚麼是 bank？銀行為甚麼特別（所以要被重點監管）？</p>
+<div class="qlink"><a class="chip" href="#q1">Q1 Risk dept objectives</a><a class="chip" href="#q2">Q2 Why banks are critical</a><a class="chip" href="#q3">Q3 What makes a bank different</a></div>
+
+<h3>1. 風險的概念 <span class="h3en">The concept of risk</span></h3>
+<ul>
+<li>傳統定義（Oxford）：<b class="en">Risk = likelihood of suffering harm</b>，只看負面。</li>
+<li>現代定義（<b class="en">ISO 31000</b>）：<b class="en">"Effect of uncertainty on objectives"</b>——可以是正面、負面或兩者。課件特意強調這個轉變：風險是"雙面的"，既帶來損失也帶來機會。</li>
+<li>風險不可能完全避免。目標<span class="k">不是 minimize risk，而是 take smart risks</span>。</li>
+<li>對任何風險都做四件事：<b class="en">Identify → Measure → Monitor → Mitigate</b>。</li>
+<li>非常重要的一句：我們<b>不預測</b>風險會不會發生，只是<b>估計它發生的概率</b>（用統計工具構建隨機變量的分布）。</li>
+<li>分析任何一種風險的 6 步結構：① Definition ② How to measure ③ How to monitor ④ How to mitigate ⑤ Regulatory (&amp; capital) issues ⑥ Practical issues。後面每一章基本都按這個結構講。</li>
+</ul>
+
+<h3>2. 課程三大目標 &amp; 風險部門兩大目標 <span class="h3en">Course objectives &amp; Risk department objectives</span></h3>
+<div class="panel">
+<p><b>課程目標</b>：① 認識銀行面臨的風險 ② 掌握 identify / measure / monitor / mitigate 的工具 ③ 理解 <b class="en">Risk – Return – Capital</b> 三者的平衡。</p>
+<p><b>Risk Department 兩大目標</b>（= Q1 答案核心）：<br>① <b class="en">Preserve the solvency of the bank</b> —— 對應 <b>Risk ↔ Capital</b>：承擔的風險要和資本匹配，資本能吸收損失。<br>② <b class="en">Create value</b> —— 對應 <b>Risk ↔ Return</b>：在 risk appetite 內承擔"算好價格"的風險賺錢。</p>
+</div>
+
+<h3>3. 甚麼是銀行，為甚麼銀行關鍵 <span class="h3en">What is a bank and why banks are critical</span></h3>
+<ul>
+<li>傳統業務：<b class="en">take deposits and make loans</b>。貸款利率 &gt; 存款利率，利差要覆蓋 ① 行政成本 ② 貸款損失 ③ 給股東滿意的 ROE。</li>
+<li>銀行關鍵是因為：① 管着大家的錢（deposits，靠信任）② 貸款決策決定了 <b>credit availability</b>，影響個人、企業、國家的經濟發展 ③ 倒閉會產生 <b class="en">systemic risk</b> 的 ripple effect。</li>
+<li>2008 危機、2020 疫情、2023 年 SVB / Signature Bank / Credit Suisse 倒閉都說明：銀行穩定不能視為理所當然。</li>
+</ul>
+
+<h3>4. 銀行面臨的 7 類風險（帶課上例子） <span class="h3en">The 7 risks of a bank</span></h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Risk</th><th>核心問題</th><th>課上例子</th></tr></thead><tbody>
+<tr><td><b>Credit risk</b></td><td>借款人會還錢嗎？</td><td>2014 年中國 10 億 RMB 違約</td></tr>
+<tr><td><b>Liquidity risk</b></td><td>儲戶會不會把錢取走？</td><td>Northern Rock 2007：5 天被取走約 GBP 2bn，最後國有化</td></tr>
+<tr><td><b>Interest rate risk</b></td><td>利率變化 + 資產負債期限錯配（1 個月存款 vs 25 年貸款）</td><td>Continental Illinois（1980s）無法匹配資產負債期限而倒閉</td></tr>
+<tr><td><b>Market risk</b></td><td>市場價格（債券、匯率等）變動造成損失</td><td>2015 年 1 月瑞士央行放棄 1.20 匯率下限：Deutsche、Citi 各虧 $50–150m，FX 經紀商 Alpari 需要救助</td></tr>
+<tr><td><b>Operational risk</b></td><td>流程、人、系統、外部事件出錯</td><td>Madoff 2009（$50bn，千餘人受害）；Kerviel（$7bn）</td></tr>
+<tr><td><b>Strategic risk</b></td><td>銀行自己做了錯誤的戰略決策</td><td>—</td></tr>
+<tr><td><b>Reputational risk</b></td><td>負面輿論造成損害</td><td>—</td></tr>
+</tbody></table></div>
+<p>關心這些風險的人：Bank's management、shareholders、regulators。</p>
+
+<h3>5. 銀行為甚麼與眾不同（Q3） <span class="h3en">What makes a bank different</span></h3>
+<ol>
+<li><b class="en">Leverage</b>：股本相對總資產非常小（W2 例子：總資產 4.5 Tn，equity 只佔 7.8%）。</li>
+<li><b class="en">Balance sheet mismatch / maturity transformation</b>：<b>borrow short, lend long</b>。原因：a) 有利可圖（短期利率 &lt; 長期利率）；b) 不得不這樣（長期存款 &lt; 長期借款需求）。代價：liquidity risk，可能出現 <b class="en">run on deposits</b>（擠兌）。</li>
+<li><b class="en">Size</b>：銀行通常規模巨大。</li>
+<li><b class="en">Systemic importance</b>：一家倒閉會通過 ripple effect 拖垮其他金融機構。</li>
+</ol>
+<p>結論：銀行 <b>更危險（槓桿）+ 更重要</b> → 需要政府介入：<b>A. Deposit insurance</b> 和 <b>B. Intense regulation</b>。</p>
+<div class="panel">
+<b>Yield curve（收益率曲線）</b>：不同期限利率連成的線。通常期限越長利率越高（風險更大、流動性更差）。三種形態：<b class="en">Steep / normal</b>（向上）、<b class="en">Flat / humped</b>（各期限差不多）、<b class="en">Inverted</b>（長端低於短端，暗示長期前景差）。
+</div>
+<div class="panel">
+<b>HK Deposit Protection Scheme (DPS)</b>：2006 年設立，每位存款人在每家 licensed bank 保障上限 <b>HK$800,000</b>。<br>不保障：restricted licensed banks 和 deposit-taking companies 的存款；structured deposits；超過 5 年的定期；bearer form deposits；offshore deposits。
+</div>
+<p><b>Regulation 演進</b>：Basel I (1988) → Basel II → Basel III (2010, capital &amp; liquidity) → Basel IV (2023 起)。不斷 internationalization 和 hardening。</p>
+
+<h3>本章術語 <span class="h3en">Key terms</span></h3>
+<table class="terms stack"><thead><tr><th>English</th><th>中文意思</th></tr></thead><tbody>
+<tr><td>ISO 31000</td><td>風險管理國際標準，把風險定義為"不確定性對目標的影響"，可正可負</td></tr>
+<tr><td>Solvency</td><td>償付能力：資產足以覆蓋負債、資本能吸收損失</td></tr>
+<tr><td>Leverage</td><td>槓桿：用很少的自有資本支撐大量資產</td></tr>
+<tr><td>Maturity transformation</td><td>期限轉換：用短期負債（存款）支持長期資產（貸款）</td></tr>
+<tr><td>Bank run / run on deposits</td><td>擠兌：大量儲戶同時取錢</td></tr>
+<tr><td>Systemic risk</td><td>系統性風險：一家機構違約引發連鎖違約，威脅整個金融體系</td></tr>
+<tr><td>Yield curve</td><td>收益率曲線：不同期限利率的連線（normal / flat / inverted）</td></tr>
+<tr><td>Deposit insurance (DPS)</td><td>存款保險；香港為 Deposit Protection Scheme，上限 HK$800k</td></tr>
+</tbody></table>
+
+<h3>本章考題 <span class="h3en">Exam questions</span></h3>
+<details class="q" id="q1" data-ch="W1/W2"><summary><span class="qn">Q1</span><span class="qt">What are the key objectives of the Risk department?</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>1. Preserve the solvency of the bank (Risk vs Capital).</b> Make sure the risks taken are compatible with the bank's capital, so that losses can be absorbed and the bank stays solvent — protecting depositors and financial stability.</li>
+<li><b>2. Create value (Risk vs Return).</b> Banking is a risk business: zero risk is not the goal. Risk enables the bank to take calculated, correctly priced risks within its risk appetite, using risk-adjusted returns (underestimating risk → losses; overestimating → missed opportunities).</li>
+<li>To do this it must <b>identify, measure, monitor and mitigate</b> all risks, define and monitor the <b>risk appetite</b> (e.g. via a Global Risk Indicator), calculate economic capital and risk-adjusted return (RaR = Profit / Economic Capital), i.e. balance <b>Risk – Return – Capital</b>.</li>
+</ul></div>
+<h4>中文理解</h4><p class="zh">兩句話：<b>保命（solvency）+ 賺錢（value）</b>。保命看 risk 對 capital，賺錢看 risk 對 return。W10 的 "Risk department mission" 進一步拆成三件事：定義並監控 risk appetite（GRI）、計算 economic capital、計算 risk-adjusted return。</p>
+<p class="tip">得分點：寫出兩個目標 + 各自對應的 trade-off（Risk–Capital / Risk–Return）+ 四個動作 identify/measure/monitor/mitigate。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Preserve Solvency:</strong> To ensure the bank remains
+solvent and can absorb losses.</p></li>
+<li><p><strong>Create Value:</strong> To enable the bank to take
+calculated risks that generate profit (Risk-Return tradeoff).</p></li>
+<li><p><strong>Specific Goals:</strong> Identify, measure, monitor, and
+mitigate risks; understand the balance among Risk, Return, and
+Capital.</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="1">已掌握</label></div></details>
+
+<details class="q" id="q2" data-ch="W1"><summary><span class="qn">Q2</span><span class="qt">Why are banks critical institutions?</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>They handle people's money:</b> banks hold deposits of individuals and companies, so the whole system relies on trust and stability.</li>
+<li><b>They allocate credit:</b> their lending decisions directly affect the availability of credit to consumers, companies and governments, and therefore economic development and growth (financial intermediation between savers and borrowers).</li>
+<li><b>Systemic risk:</b> the failure of one bank can create a ripple effect leading to defaults of other institutions and threatening the stability of the entire financial system.</li>
+<li>Hence a strong and resilient banking system is the foundation for sustainable economic growth (lessons of 2008, the 2020 pandemic, and SVB / Signature / Credit Suisse in 2023).</li>
+<li><i>Example:</i> Northern Rock 2007 — depositors withdrew ~GBP 2bn in 5 days; the bank was nationalised.</li>
+</ul></div>
+<h4>中文理解</h4><p class="zh">三個關鍵詞：<b>deposits（管錢）、credit（放貸影響經濟）、systemic risk（會傳染）</b>。所以政府才提供存款保險並嚴格監管。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Deposit Handling:</strong> They hold people’s deposits,
+requiring trust and stability.</p></li>
+<li><p><strong>Economic Influence:</strong> Their lending decisions
+directly influence the availability of credit for consumers, companies,
+and governments, thereby affecting economic development.</p></li>
+<li><p><strong>Systemic Importance:</strong> Bank failures can create a
+“ripple effect” leading to systemic risk, threatening the stability of
+the entire financial system.</p></li>
+</ul>
+<p>Example: In 2007 depositors queued to withdraw GBP 2bn in 5 days from
+Northern Rock. The bank was nationalised because ordinary people’s
+savings — and other banks’ confidence — were at stake.</p></div></details><label class="okc"><input type="checkbox" data-q="2">已掌握</label></div></details>
+
+<details class="q" id="q3" data-ch="W1"><summary><span class="qn">Q3</span><span class="qt">What makes a bank different?</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ol>
+<li><b>Leverage:</b> very small equity relative to total assets (e.g. equity ≈ 7–8% of the balance sheet), so small asset losses can wipe out capital.</li>
+<li><b>Balance sheet mismatch (maturity transformation):</b> banks borrow short (deposits) and lend long (loans) — because it is profitable (short rates &lt; long rates under a normal yield curve) and because long-term deposits are scarcer than long-term borrowing needs. This creates liquidity and interest-rate risk and the possibility of a run on deposits.</li>
+<li><b>Size:</b> banks tend to be very large institutions.</li>
+<li><b>Systemic importance:</b> they hold deposits and finance the economy; one failure can spread to others.</li>
+</ol>
+<p>Consequence: banks are <b>more risky and more important</b> than other firms → government intervention through <b>(A) deposit insurance</b> (e.g. HK DPS, up to HK$800,000 per depositor per bank) and <b>(B) intense regulation</b> (Basel I → II → III → IV).</p></div>
+<h4>中文理解</h4><p class="zh">記 4 個詞：<b>Leverage, Mismatch, Size, Systemic</b>，最後落到兩個後果：存款保險 + 嚴監管。例子：你存 HK$500k 明天可以取走，銀行卻把錢借給開發商 25 年。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>High Leverage:</strong> Banks typically have very small
+equity amounts relative to their total assets.</p></li>
+<li><p><strong>Balance Sheet Mismatch:</strong> They borrow short-term
+(deposits) and lend long-term (loans), engaging in maturity
+transformation.</p></li>
+<li><p><strong>Size:</strong> They tend to be very large
+institutions.</p></li>
+<li><p><strong>Systemic Importance &amp; Regulation:</strong> Due to
+their role in the economy, they face intense regulation and often
+benefit from deposit insurance schemes.</p></li>
+</ul>
+<p>Example: You put HKD 500,000 into a bank; the bank lends HKD 10m to a
+property developer for 25 years. Your money can be withdrawn tomorrow;
+the loan cannot come back for decades.</p></div></details><label class="okc"><input type="checkbox" data-q="3">已掌握</label></div></details>
+</section>
+
+<!-- ======================= W2 ======================= -->
+<section class="pane band" id="p-w2">
+<h2>W2 · Introduction to Banking &amp; Enterprise-Wide Risk Management (GRIs)</h2>
+<p class="ensum"><b>In English · </b>Accounting basics (double entry, P&amp;L vs cash flow, DuPont ROE), how leverage amplifies returns and losses, how the Risk function is organised (CRO, committees, three lines of defence), and how Enterprise Risk Management aggregates all risks into a Global Risk Indicator calibrated to risk capacity, tolerance, appetite and profile.</p>
+<p class="lead">會計基礎 → 銀行怎麼賺錢、風險從哪來 → 風險部門怎麼組織 → 好的 CRO → 用 Global Risk Indicator 把所有風險合成一個數。</p>
+<div class="qlink"><a class="chip" href="#q1">Q1 Risk dept objectives（同 W1）</a><a class="chip" href="#q17">三道防線概念 → Q17</a></div>
+
+<h3>1. 會計入門（讀懂銀行報表用） <span class="h3en">A primer on financial accounting</span></h3>
+<ul>
+<li><b class="en">Double-entry bookkeeping</b>（複式記賬，Luca Pacioli，威尼斯）：每筆交易記兩邊，<b>Uses (Assets/Expenses) = Resources (Liabilities + Equity / Income)</b>，永遠平衡。兩本賬：Diary（流水）和 Ledger（T-accounts 按科目匯總）。</li>
+<li><b class="en">Balance sheet</b>：Assets = Liabilities + Equity。</li>
+<li><b class="en">P&amp;L 與 Cash flow 不一致</b>：因為 deferrals（應收/應付）、value adjustments（如折舊 D&amp;A）、financing 和 investment 活動。</li>
+<li>HUA Estates 例子：Revenue 80 − Expenses 8 = Gross margin 72；− D&amp;A 25 = Operating margin 47；− Interest 24 = <b>PBT 23</b>，利潤累積進 Equity（250 → 273）。</li>
+</ul>
+<div class="panel"><b>DuPont 公式</b>：ROE = PAT / Equity = <b>(PAT / Sales)</b> × <b>(Sales / Assets)</b> × <b>(Assets / Equity)</b> = Efficiency × Asset productivity × Leverage。邏輯：股東出資 → 借債加槓桿買資產 → 資產產生銷售 → 高效經營得利潤。Buffett 認為 ROE 是最重要的單一比率。</div>
+
+<h3>2. 銀行業務邏輯與風險 <span class="h3en">The logic and risks of banking</span></h3>
+<ul>
+<li>核心：借"別人的錢"（存款，付利息）去放貸（收利息）→ <b class="en">Net interest margin</b>。銀行是 <b>leveraged business</b>。</li>
+<li>最核心的風險：錢能不能收回 = <b>credit risk</b>。若借款人不還，先由資本吸收，資本耗盡則儲戶受損。</li>
+<li><b>槓桿放大效應</b>（ROA 10%）：無負債 ROE 10%；50% 債務（4% 利率）ROE 16%；80% 債務 ROE ≈ 34%；但如果 ROA 跌到 0，80% 槓桿下股東變成虧損——槓桿雙向放大。</li>
+<li><b>Investors vs creditors</b>：債權人要穩定、只要 equity 沒耗盡就安全；股東享受全部上行，更願意冒險。違約是股東在 equity 已無價值時的"理性決定"。</li>
+<li><b>兩類錯誤</b>：<b class="en">Error type 1 = credit loss</b>（借給了不該借的人）；<b class="en">Error type 2 = opportunity cost</b>（拒絕了好客戶）。"Two types of bikers: already fell or are going to fall"——零損失不可能。</li>
+<li><b>Goal #1 Risk ↔ Capital</b>：防損失、保 solvency，風險越高需要越多資本。<b>Goal #2 Risk ↔ Return</b>：在 risk appetite 內最大化回報，用 <b class="en">risk-adjusted return</b> 定價。</li>
+<li><b>Total risk</b> = Credit + Market + Operational + Other − <b>Diversification</b>。</li>
+<li>Basel 最低資本要求基於 <b class="en">Risk-Weighted Assets (RWA)</b>。</li>
+</ul>
+
+<h3>3. 組織架構 <span class="h3en">Organization</span></h3>
+<ul>
+<li>Risk 是 <b class="en">hybrid control &amp; support unit</b>（與 Finance、HR、IT、Legal/Audit/Compliance 並列支持與控制單元）。</li>
+<li>Risk 部門（CRO 領導）分：Global Risk Management (ERM)、Credit Risk（Large corporates / SME / FI / Retail）、Non-Financial Risks（Operational, IT, Cyber, ESG）、Market Risk（FX, IRR, CVA, CCR）、Liquidity &amp; Structural、Regulatory Risk、Recovery。</li>
+<li><b class="en">Credit Risk Life Cycle</b>：① Analysis/Assessment ② Underwriting/Risk taking ③ Monitoring ④ Provisioning/Work-out/Recovering（W3、W4 按這個講）。</li>
+<li><b>委員會</b>：Board 層 Risk Committee of the Board；高管層 Executive Committee、Strategic Committee、Reputation Committee；部門層 Credit Committee、<b class="en">ALCO</b>（Asset &amp; Liability Committee）、Operational Risk Committee。</li>
+</ul>
+
+<h3>4. 好的 CRO（Chief Risk Officer） <span class="h3en">What makes a good CRO</span></h3>
+<ul>
+<li><b>Holistic view</b>：CEO 的 co-pilot，要有全行視角的總風險度量（ERM / GRI）。</li>
+<li><b>Credibility &amp; independence</b>：風險部門由一個人（CRO）統一領導；CRO 向 CEO，最好向 Board 匯報。</li>
+<li><b>Technical skills</b>：風險職能在層級上更重要、覆蓋更多風險、工具更複雜。</li>
+<li>風險分析既是 science 也是 art：<b>personal judgement + empirical approach</b>；要做 scenarios、sensitivity、worst case、stress test（"what if?"）。</li>
+</ul>
+
+<h3>5. ERM 與 Global Risk Indicator (GRI) <span class="h3en">ERM and the Global Risk Indicator</span></h3>
+<div class="panel"><b>銀行利潤表鏈條（Santander 2021 簡化）</b>：Interest income 55 − Interest expense 15 = <b>Net interest margin 40</b>；+ Fees &amp; trading 20 = <b>Gross margin 60</b>；− Loan provisions 8；− Expenses &amp; taxes 32 = <b>Net profit 10</b>，ROE ≈ 9%。<br>風險比率：NPL ratio 3.6%、Loan-to-deposit 110%、Coverage ratio、Capital ratio（CET1 12%）、Cost-to-income 46%。<br>Sensitivities：如果 NPL 翻倍 → 少收利息 + 多提撥備 → 先吃掉利潤，再吃資本。Peer analysis 幫助判斷風險水平。</div>
+<ul>
+<li><b>Risk Function 三原則</b>：① 清晰的 <b class="en">risk appetite</b>（正常與壓力情景下願承擔的風險，每年討論）② 風險必須與 <b>capital level</b> 匹配（"you can't eat more than you can digest"）③ 使用 <b>risk-adjusted return</b>，交易要正確定價。</li>
+<li><b>GRI 三層</b>：Bank-wide level（一個數代表全行風險）→ Risk level（credit、market…）→ Indicator level（NPL ratio、Trading book VaR…）。</li>
+<li>實施：先 <b>top-down</b>（識別風險、定權重、選指標、定刻度、定限額），再 <b>bottom-up</b>（算每個指標得分 → 匯總到風險層 → 匯總到全行）。</li>
+<li>構建 GRI 的 6 步：① Identify the risks ② What type of bank? ③ Weighting of each risk ④ Select indicators for each risk ⑤ Weight indicators within each risk ⑥ Define the scale (1–10 / Very low – Very high)。</li>
+</ul>
+<div class="panel"><b>風險水平四個概念（從大到小）</b>：<br><b class="en">Risk Capacity</b>：突破監管限制前最多能承擔的風險 &gt; <b class="en">Risk Tolerance</b>：基於業務和風險戰略的最大風險（內部限額）&gt; <b class="en">Risk Appetite</b>：為實現業務目標願意承擔的風險 &gt; <b class="en">Risk Profile</b>：當前實際風險水平。</div>
+
+<h3>6. Food for thought（行為金融與風險管理） <span class="h3en">Five basic questions on risk management</span></h3>
+<ul>
+<li>1863 年給銀行家的建議：不鼓勵投機、貸款要按期收回、避免集中度、客戶不能決定銀行政策、<b>有疑問就說 NO</b>。</li>
+<li>人是 <b>inconsistent、irrational</b>（Kahneman <b class="en">Prospect Theory</b>：損失的痛苦大於同等收益的快樂；<b class="en">sunk cost</b>：繼續往爛項目砸錢）、<b>perceptions are wrong</b>、<b>nudge-able</b>（framing：同一個賭局包裝成"彩票"更受歡迎）、<b>world is complex</b>（Taleb, Black Swan）。</li>
+<li>誰定 risk appetite？<b>Board of Directors</b>；Risk 部門確保日常執行符合 appetite。</li>
+<li>零損失不可能；要保證：不承擔無法計量和監控的風險；錯誤規模與銀行規模成比例；風險定價正確。</li>
+<li>風險管理是全行責任：<b class="en">Three lines of defense</b> — 1st Business，2nd Risk Department，3rd Audit。</li>
+<li>Chance（擲骰子，可以算概率）vs Skill（評估公司，有人的因素，難以預測和計量）。"All models are wrong, some are useful."</li>
+</ul>
+
+<h3>本章術語 <span class="h3en">Key terms</span></h3>
+<table class="terms stack"><thead><tr><th>English</th><th>中文意思</th></tr></thead><tbody>
+<tr><td>Double-entry bookkeeping</td><td>複式記賬，每筆交易兩邊記錄，永遠平衡</td></tr>
+<tr><td>DuPont formula</td><td>杜邦公式：ROE = 利潤率 × 資產周轉率 × 槓桿</td></tr>
+<tr><td>ROE / ROA</td><td>淨資產收益率 / 總資產收益率</td></tr>
+<tr><td>Net Interest Margin (NIM)</td><td>淨利息收入：利息收入 − 利息支出</td></tr>
+<tr><td>NPL ratio</td><td>不良貸款率 = impaired loans / total loans</td></tr>
+<tr><td>Cost-to-income ratio</td><td>成本收入比，衡量經營效率</td></tr>
+<tr><td>Risk-Weighted Assets (RWA)</td><td>風險加權資產，按風險給資產加權，資本要求的分母</td></tr>
+<tr><td>Risk appetite</td><td>風險偏好：為實現業務目標願意承擔的風險水平，由 Board 設定</td></tr>
+<tr><td>Risk capacity / tolerance / profile</td><td>風險承載上限（監管）/ 風險容忍度（內部限額）/ 當前風險狀況</td></tr>
+<tr><td>ERM / ERWM</td><td>Enterprise(-Wide) Risk Management，全面風險管理</td></tr>
+<tr><td>Global Risk Indicator (GRI)</td><td>把各類風險按權重和刻度合成一個全行風險分數</td></tr>
+<tr><td>CRO</td><td>首席風險官，獨立，向 CEO 或 Board 匯報</td></tr>
+<tr><td>ALCO</td><td>資產負債管理委員會</td></tr>
+<tr><td>Three lines of defense</td><td>三道防線：業務 / 風險 / 內審</td></tr>
+<tr><td>Error type 1 / type 2</td><td>信用損失 / 機會成本（拒掉好客戶）</td></tr>
+<tr><td>Prospect theory</td><td>前景理論：人對損失比對收益更敏感</td></tr>
+</tbody></table>
+</section>
+
+<!-- ======================= W3 ======================= -->
+<section class="pane band" id="p-w3">
+<h2>W3 · Credit Risk Assessment: Ratings</h2>
+<p class="ensum"><b>In English · </b>Credit risk is the possibility of loss from a counterparty failing to honour an obligation. Expected credit loss = PD × EAD × LGD is covered by provisions; unexpected loss by capital at 99.9%. A credit rating measures PD using quantitative ratios and qualitative factors; external ratings come mainly from S&amp;P, Moody's and Fitch.</p>
+<p class="lead">信用風險的直覺 → ECL 三參數 → 評級是甚麼、誰做、怎麼做 → 金融機構的評級（GRI）。</p>
+<div class="qlink"><a class="chip" href="#q18">Q18 ECL 三參數</a><a class="chip" href="#q19">Q19 Credit rating</a><a class="chip" href="#q20">Q20 三大評級機構</a><a class="chip" href="#q21">Q21 定量/定性要素</a></div>
+
+<h3>1. Credit risk 定義與術語 <span class="h3en">Credit risk: definition and terminology</span></h3>
+<p><b class="en">Credit risk</b>：因交易對手 <b>無能力或不願意（inability or unwillingness）</b> 履約（付款或其他義務）而造成經濟損失的可能性。銀行、保險、基金、企業、個人都可能承擔。<b>Time is risk</b>：期限越長越危險。通常是銀行最大的風險。</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Term</th><th>意思</th></tr></thead><tbody>
+<tr><td><b>Illiquidity</b></td><td>沒有足夠現金流支付短期債務</td></tr>
+<tr><td><b>Insolvency</b></td><td>負債超過資產</td></tr>
+<tr><td><b>Default</b></td><td>未履行合同義務（付款或其他）</td></tr>
+<tr><td><b>Event of Default (EOD)</b></td><td>違約若在 cure period 內不糾正或豁免，貸款人可要求全額提前還款。包括 payment default、breach of covenants、insolvency；會觸發 cross-default、評級下調等</td></tr>
+<tr><td><b>Bankruptcy</b></td><td>處理 EOD 的法律程序，法院介入，結果是 restructuring 或 liquidation</td></tr>
+<tr><td><b>PD</b></td><td>違約概率，用百分比或評級（AAA、AA…）表示</td></tr>
+<tr><td><b>Provisions</b></td><td>撥備：為潛在貸款損失預留的費用</td></tr>
+</tbody></table></div>
+<p><b>Credit risk 來源（EAD）</b>：Loans（secured/unsecured）、Leases、Bonds、Credit lines（如 credit card，EAD 不明顯，因為未使用額度可能被提取）、Guarantees &amp; trade products（SBLC）、Derivatives（如 FX forward，若對方違約，銀行面臨重置成本）。</p>
+
+<h3>2. Expected Credit Loss <span class="h3en">ECL, expected vs unexpected loss</span></h3>
+<div class="panel"><b>ECL = PD × EAD × LGD</b><br>• <b>PD</b>（Probability of Default）來自借款人的 credit rating<br>• <b>EAD</b>（Exposure at Default）違約時的風險敞口（假設一分不回收的最大損失）<br>• <b>LGD</b>（Loss Given Default）違約後損失的比例 = 1 − Recovery rate，取決於交易結構：<b>seniority（優先/次級）和 collateral（抵押）</b>。有抵押的貸款 LGD 更低。<br>監管要求 ECL 由 <b>provisions</b> 覆蓋。</div>
+<div class="panel" id="eclcalc"><b>ECL 計算器</b>（也可用來算 W8 的 CVA：Exposure × PD × LGD）
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:10px 0">
+<label>EAD<br><input id="cE" type="number" value="1000000" style="font-size:16px;width:100%;padding:8px"></label>
+<label>PD (%)<br><input id="cP" type="number" value="2" step="0.1" style="font-size:16px;width:100%;padding:8px"></label>
+<label>LGD (%)<br><input id="cL" type="number" value="60" step="1" style="font-size:16px;width:100%;padding:8px"></label>
+</div>
+<div style="font:700 clamp(26px,4vw,38px) 'Source Serif 4',serif" id="cOut">ECL = 12,000</div>
+<p style="margin:0;color:var(--mut)" id="cTxt"></p></div>
+<div class="panel"><b>Expected vs Unexpected Loss</b><br>Actual credit loss = <b>ECL + Unexpected Credit Loss (UCL)</b>。<br>• ECL → 由 <b>provisions</b> 覆蓋<br>• UCL → 由 <b>Regulatory Capital</b> 覆蓋，校準到 <b>99.9%</b> 置信度（千年一遇才會超過資本）<br>• <b>Economic Capital</b>：銀行自己按風險偏好、評級、盈利目標決定（Board 定義），可以再加 extra buffer<br>• 超過 99.9% 的極端尾部：不覆蓋（持有資本太貴）</div>
+
+<h3>3. Lending criteria：5Cs <span class="h3en">Lending criteria: the 5Cs</span></h3>
+<ul><li><b>Capacity</b>：產生現金流還款的能力</li><li><b>Capital</b>：借款人自有投入，吸收損失的緩衝</li><li><b>Collateral</b>：抵押品</li><li><b>Conditions</b>：外部環境、貸款條件（covenants）</li><li><b>Character</b>：信譽、歷史、人品</li></ul>
+<p>直覺上：用途合理、金額與用途匹配、背景、有收入還款（<b>cash flow approach</b>）、財富大於貸款（<b>value approach</b>）。</p>
+
+<h3>4. Credit Rating 與評級機構 <span class="h3en">Credit ratings and rating agencies</span></h3>
+<ul>
+<li><b>Credit rating</b>：對 PD 的度量，對借款人 creditworthiness 的量化評估。基於財務狀況（solvency、leverage、profitability、liquidity、融資能力）+ 管理層、股東、行業、國家、宏觀、監管環境。影響融資能力、成本和 covenants。<b>從不是靜態的</b>。</li>
+<li>兩類：<b>External</b>（Credit Rating Agencies，在金融市場中作用關鍵）；<b>Internal</b>（銀行內部模型，風險管理和監管工具）。</li>
+<li>CRA 起源於 1900 年代初的美國，受 <b>SEC</b> 監管；主要目的是進入並促進 <b>debt capital markets</b>（降低資訊成本、擴大投資者群、促進流動性）。<b>Big Three（S&amp;P、Moody's、Fitch）約佔 94%</b>。</li>
+<li>評級刻度：<b class="en">Investment Grade</b> = AAA 到 BBB−（Moody's Aaa–Baa3）；<b class="en">Speculative grade / High-yield / Junk / Non-IG</b> = BB+ 及以下。各機構評級基本一致可對照。</li>
+<li><b>CreditWatch</b>：短期可能的方向；<b>Outlook</b>：中期（最長 2 年）方向，Positive / Negative / Stable。</li>
+<li>評級方法既有 <b>quantitative</b>（財務模型估 PD）又有 <b>qualitative</b>（通過 "adjustments" 和 "overrides" 加入）。</li>
+<li>Rating transition（評級遷移矩陣）、cumulative default rates：評級越低違約率越高、期限越長累積違約率越高。</li>
+</ul>
+<div class="panel"><b>對評級機構的批評</b>：① <b>反應慢</b>（幾個月才下調）② <b>利益衝突</b>（issuer-pays，收入來自被評對象）③ <b>可信度</b>：Enron 2001 破產前 4 天還是 IG；2006 年 Moody's 評為 AAA 的 MBS 中 73% 到 2010 年成了 junk；Lehman 破產前一晚還是 A；2009–2011 歐債危機中大量下調國家評級；SVB 2023 倒閉前是 A 級。</div>
+<div class="panel"><b>Altman Z-score (1968)</b>：Z = 1.2X1 + 1.4X2 + 3.3X3 + 0.6X4 + 1.0X5<br>X1 (CA−CL)/TA 流動性；X2 Retained earnings/TA 槓桿；X3 EBIT/TA 盈利；X4 Market value of equity/Total liabilities 償付；X5 Sales/TA 效率。<br>Z &gt; 3.0 不太可能違約；2.7–3.0 警戒；1.8–2.7 違約可能性高；&lt; 1.8 非常高。</div>
+<p><b>Internal rating 的用途</b>：credit approval、組合管理與監控；pricing、limits、terms；決定 <b>provisions 和 regulatory capital</b>（rating → PD → ECL 和 RWA）。模型需監管審閱並定期重新校準。評級下調會降低一筆貸款的風險調整收益。</p>
+
+<h3>5. 企業評級工具怎麼建（7 步） <span class="h3en">Building a corporate rating tool</span></h3>
+<ol><li>Identify main risks（Financial、Business、Management、Country…）</li><li>Define indicators for each risk</li><li>Define weights</li><li>Set scale for each indicator</li><li>Assess risk level &amp; assign score</li><li>Calculate total risk level</li><li>Assign credit rating and PD（master scale，如 96–100 = AAA，PD &lt; 0.02%；&lt;25 = CCC，PD &gt; 10.6%）</li></ol>
+<div class="scroll"><table class="stack"><thead><tr><th>Quantitative 指標</th><th>公式</th><th>含義</th></tr></thead><tbody>
+<tr><td>Long-term financial structure</td><td>Net worth / Fixed assets</td><td>償付能力，權益有多少被固定資產佔用</td></tr>
+<tr><td>Short-term financial structure</td><td>(AR + Cash) / Current liabilities</td><td>流動性</td></tr>
+<tr><td>Fixed assets quality</td><td>Fixed assets / Total assets</td><td>賺錢資產，高度依行業而定</td></tr>
+<tr><td>Current assets quality</td><td>AR/Sales×365；Inventory/Sales×365；AP/COGS×365</td><td>收款天數、存貨天數、付款天數</td></tr>
+<tr><td>Leverage</td><td>Net worth / Total assets</td><td>吸收損失的能力</td></tr>
+<tr><td>Size</td><td>Balance sheet size</td><td>規模只是實力的一個維度</td></tr>
+<tr><td>Turnover</td><td>Sales growth</td><td>增長要可持續</td></tr>
+<tr><td>Profitability</td><td>EBITDA/Sales；Net profit/Sales</td><td>利潤率越高緩衝越厚</td></tr>
+<tr><td>Cash flow generation</td><td>EBITDA/Interest；Net debt/EBITDA</td><td>付息和還本能力（Net debt = LT + ST debt − cash）</td></tr>
+</tbody></table></div>
+<p><b>Qualitative</b>：① External cash flow sources（access to capital markets、shareholders strength、credit lines）② Management team（strategic direction、financial philosophy、internal cohesion、corporate governance）③ Business industry（cyclicality、competition = <b>Porter's Five Forces</b>、technology、industry margins）④ Black/Grey swans（reputation、weather、war）。<br>Microsoft 例子：總分 94/100 → AAA（甚至高於 country ceiling）。</p>
+
+<h3>6. 金融機構評級（FI rating / GRI 的信用部分） <span class="h3en">Rating financial institutions</span></h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Indicator</th><th>定義</th><th>Very low 風險</th><th>Very high 風險</th></tr></thead><tbody>
+<tr><td>NPL ratio</td><td>Impaired loans / Total loans</td><td>&lt;0.5%</td><td>&gt;3%</td></tr>
+<tr><td>NPL coverage ratio</td><td>Provisions / Impaired loans</td><td>&gt;100%</td><td>&lt;30%</td></tr>
+<tr><td>Cost of risk</td><td>Provisions / Total loans</td><td>&lt;0.5%</td><td>&gt;2%</td></tr>
+<tr><td>Group / industry / geographic concentration</td><td>Top 20 groups、最大行業、最大地區 / Total loans</td><td>&lt;10% / &lt;20%</td><td>&gt;25% / &gt;50%</td></tr>
+<tr><td>CET1 ratio</td><td>CET1 / RWA</td><td>&gt;15%</td><td>&lt;6%</td></tr>
+<tr><td>Tier 1 leverage ratio</td><td>Tier 1 / Total assets</td><td>&gt;6%</td><td>&lt;3%</td></tr>
+</tbody></table></div>
+<p>HSBC 例子：Credit risk 權重 60%，信用部分得分 2.25（Low）。銀行分析不同於企業：要看 systemic risk、存款保護、槓桿、市場風險、操作風險等。<b>Country risk</b>（附錄）：法律變化、徵收、貨幣貶值、匯兌限制、戰爭；<b>country ceiling</b>（企業評級通常不高於所在國）；緩釋：當地法律、盡調、雙邊投資協定、political risk insurance。</p>
+
+<h3>本章術語 <span class="h3en">Key terms</span></h3>
+<table class="terms stack"><thead><tr><th>English</th><th>中文意思</th></tr></thead><tbody>
+<tr><td>Probability of Default (PD)</td><td>違約概率</td></tr>
+<tr><td>Exposure at Default (EAD)</td><td>違約時風險敞口</td></tr>
+<tr><td>Loss Given Default (LGD)</td><td>違約損失率 = 1 − 回收率</td></tr>
+<tr><td>Expected Credit Loss (ECL)</td><td>預期信用損失 = PD × EAD × LGD，用撥備覆蓋</td></tr>
+<tr><td>Unexpected Loss (UL / UCL)</td><td>非預期損失，用資本覆蓋（99.9%）</td></tr>
+<tr><td>Economic capital</td><td>經濟資本：銀行按內部模型和風險偏好計算的資本</td></tr>
+<tr><td>Regulatory capital</td><td>監管資本：按監管規則要求持有的資本</td></tr>
+<tr><td>Credit Rating Agency (CRA)</td><td>評級機構：S&amp;P、Moody's、Fitch</td></tr>
+<tr><td>Investment grade / Junk</td><td>投資級（BBB− 及以上）/ 投機級（BB+ 及以下）</td></tr>
+<tr><td>CreditWatch / Outlook</td><td>短期觀察 / 中期（≤2年）展望</td></tr>
+<tr><td>Event of Default (EOD)</td><td>違約事件，可觸發加速到期</td></tr>
+<tr><td>Cross-default</td><td>交叉違約：其他債務違約也觸發本貸款違約</td></tr>
+<tr><td>5Cs</td><td>Capacity, Capital, Collateral, Conditions, Character</td></tr>
+<tr><td>Altman Z-score</td><td>用 5 個比率預測破產的模型</td></tr>
+<tr><td>Porter's Five Forces</td><td>行業競爭五力：現有競爭、進入壁壘、替代品、客戶議價力、供應商議價力</td></tr>
+<tr><td>Country ceiling</td><td>國家上限：企業評級一般不超過所在國主權評級</td></tr>
+<tr><td>EBITDA</td><td>息稅折舊攤銷前利潤 = Operating income + D&amp;A</td></tr>
+<tr><td>Net debt / EBITDA</td><td>淨債務/EBITDA，幾年現金流能還清債務</td></tr>
+<tr><td>NPL coverage ratio</td><td>撥備覆蓋率 = provisions / impaired loans</td></tr>
+<tr><td>Cost of risk</td><td>信用成本 = provisions / total loans</td></tr>
+</tbody></table>
+
+<h3>本章考題 <span class="h3en">Exam questions</span></h3>
+<details class="q" id="q18" data-ch="W3"><summary><span class="qn">Q18</span><span class="qt">What are the three parameters of Expected Credit Loss in banking?</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><p><b>ECL = PD × EAD × LGD</b></p><ul>
+<li><b>PD – Probability of Default:</b> likelihood that the borrower defaults within a given horizon; derived from the obligor's credit rating.</li>
+<li><b>EAD – Exposure at Default:</b> the amount the bank is exposed to when default occurs (maximum loss if nothing is recovered). Not always obvious, e.g. undrawn credit-card lines or derivatives.</li>
+<li><b>LGD – Loss Given Default:</b> percentage of the exposure lost after recoveries (= 1 − recovery rate); depends on transaction structure — seniority and collateral (secured loans have lower LGD).</li>
+</ul><p>ECL must be covered by provisions; unexpected loss is covered by regulatory capital (99.9% confidence). <i>Example:</i> EAD 1,000,000 × PD 2% × LGD 60% = ECL 12,000.</p></div>
+<h4>中文理解</h4><p class="zh">PD 看"人"（評級），EAD 看"欠多少"，LGD 看"交易結構"（有沒有抵押、是不是優先）。三個相乘就是平均會虧多少，靠撥備覆蓋。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>PD (Probability of Default):</strong> Likelihood of a
+borrower defaulting.</p></li>
+<li><p><strong>EAD (Exposure at Default):</strong> Total exposure when
+default occurs.</p></li>
+<li><p><strong>LGD (Loss Given Default):</strong> Percentage of exposure
+lost if default occurs (1 - Recovery Rate).</p></li>
+<li><p><em>Formula:</em> ECL = PD × EAD × LGD.</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="18">已掌握</label></div></details>
+
+<details class="q" id="q19" data-ch="W3"><summary><span class="qn">Q19</span><span class="qt">Define and briefly explain what a Credit Rating is</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Definition:</b> a credit rating is a measurement of the probability of default (PD) — a quantified assessment of a borrower's creditworthiness, i.e. its ability and willingness to meet its obligations.</li>
+<li><b>Based on</b> financial condition (solvency, leverage, profitability, liquidity, ability to raise funds) and qualitative factors (management, shareholders, industry, country, macro and regulatory environment). Methodologies are quantitative (financial models/ratios) adjusted by qualitative overrides.</li>
+<li><b>Impact:</b> determines access to financing, its cost and contractual covenants; it is never static.</li>
+<li><b>Two types:</b> external (by credit rating agencies — key role in debt capital markets) and internal (by banks — used for approvals, pricing, limits, provisions and regulatory capital).</li>
+<li>Expressed on a scale (AAA … D); BBB− and above = investment grade, BB+ and below = speculative/junk.</li>
+</ul><p><i>Example:</i> Microsoft is rated AAA, so it borrows at very low rates; a CCC company pays much more or cannot borrow.</p></div>
+<h4>中文理解</h4><p class="zh">評級 = 用一個字母代表違約概率。要點：定義（PD）、依據（定量+定性）、作用（融資成本/條件）、兩類（外部/內部）、刻度（IG vs junk）。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Definition:</strong> A quantified assessment of a
+borrower’s creditworthiness and likelihood of default (PD).</p></li>
+<li><p><strong>Explanation:</strong> It is based on financial condition
+(solvency, leverage, profitability), management, industry, and macro
+environment. It impacts financing costs and covenants. Can be external
+(Agencies) or internal (Bank models).</p></li>
+</ul>
+<p>Example: S&amp;P rates Microsoft AAA, meaning almost no chance of
+default, so Microsoft can borrow at very low interest rates. A CCC-rated
+company pays much higher rates or cannot borrow at all.</p></div></details><label class="okc"><input type="checkbox" data-q="19">已掌握</label></div></details>
+
+<details class="q" id="q20" data-ch="W3"><summary><span class="qn">Q20</span><span class="qt">Name three major credit rating agencies</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ol><li><b>Standard &amp; Poor's (S&amp;P Global Ratings)</b></li><li><b>Moody's Investors Service</b></li><li><b>Fitch Ratings</b></li></ol>
+<p>The "Big Three" account for about 94% of all ratings; they originated in the US in the early 1900s and are regulated by the SEC. Criticised for slow reaction, conflicts of interest (issuer-pays model) and credibility (Enron, MBS in 2007–08, Lehman, SVB).</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p>Standard &amp; Poor’s (S&amp;P)</p></li>
+<li><p>Moody’s Investors Service</p></li>
+<li><p>Fitch Ratings<br />
+<em>(Often referred to as the “Big Three”)</em></p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="20">已掌握</label></div></details>
+
+<details class="q" id="q21" data-ch="W3"><summary><span class="qn">Q21</span><span class="qt">Main quantitative and qualitative elements in rating methodologies for corporates</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex">
+<p><b>Quantitative (financial ratios):</b></p><ul>
+<li>Financial structure / solvency: Net worth / Fixed assets; Net worth / Total assets (leverage)</li>
+<li>Liquidity: (AR + Cash) / Current liabilities; current ratio, acid test</li>
+<li>Asset quality: Fixed assets / Total assets; days receivable, inventory, payable</li>
+<li>Profitability: EBITDA margin, net profit margin, ROE</li>
+<li>Cash-flow generation / debt capacity: EBITDA / Interest, Net debt / EBITDA, Operating cash flow / Financial expense</li>
+<li>Size (balance sheet, net sales) and turnover (sales growth)</li></ul>
+<p><b>Qualitative:</b></p><ul>
+<li>External cash-flow sources: access to capital markets, shareholder strength, available credit lines</li>
+<li>Management team: strategic direction, financial philosophy (aggressiveness), internal cohesion, corporate governance</li>
+<li>Business / industry: cyclicality, competition (Porter's Five Forces), technology, industry profit margins</li>
+<li>Country risk and black/grey swans: reputational issues, weather, war</li></ul>
+<p>Qualitative judgement enters via adjustments and overrides; weights and scales are calibrated with peer analysis.</p></div>
+<h4>中文理解</h4><p class="zh">定量記 6 組：結構、流動性、資產質量、盈利、現金流/償債、規模增長；定性記 4 組：外部資金來源、管理層、行業（五力）、黑天鵝/國家。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Quantitative Elements:</strong> Financial ratios such as
+Leverage (Net Debt/EBITDA), Profitability (EBITDA Margin, ROE),
+Liquidity (Current Ratio), Cash Flow generation (OCF/Financial Expense),
+Size, Turnover.</p></li>
+<li><p><strong>Qualitative Elements:</strong></p>
+<ul>
+<li><p><strong>Management:</strong> Quality, track record, strategic
+direction, corporate governance.</p></li>
+<li><p><strong>Industry/Business:</strong> Competitive position,
+Porter’s Five Forces, cyclicality, barriers to entry.</p></li>
+<li><p><strong>External Factors:</strong> Country risk, access to
+capital markets, shareholder strength.</p></li>
+</ul></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="21">已掌握</label></div></details>
+</section>
+
+<!-- ======================= W4 ======================= -->
+<section class="pane band" id="p-w4">
+<h2>W4 · Credit Risk Underwriting, Monitoring and Mitigation</h2>
+<p class="ensum"><b>In English · </b>Underwriting turns assessment into decisions: structuring (obligor, use of funds, amount, tenor, pricing, conditions, collateral, covenants, undertakings), project finance sized by DSCR, mitigation (due diligence, documentation, collateral, syndication, derivatives such as CDS, diversification), monitoring via early alerts and stress tests, and IFRS 9 staging for provisions.</p>
+<p class="lead">評估完風險，接下來是"做決定"：怎麼設計一筆貸款、怎麼緩釋、放款後怎麼監控、出問題怎麼分類和撥備。</p>
+<div class="qlink"><a class="chip" href="#q22">Q22 Structuring 要素</a><a class="chip" href="#q23">Q23 DSCR</a><a class="chip" href="#q24">Q24 CDS</a><a class="chip" href="#q25">Q25 監控工具</a><a class="chip" href="#q26">Q26 IFRS 9</a></div>
+
+<h3>1. Credit risk management cycle <span class="h3en">The credit process</span></h3>
+<p>Client selection → Rating（obligor due diligence、PD）→ Risk appetite setting（按客戶 profile 和評級定 credit limits）→ Underwriting（佔用額度與 appetite 一致，文件和經濟條件符合政策）→ Monitoring and management（發現並處理 <b class="en">SICR</b> — Significant Increase in Credit Risk）。每年至少 annual review 一次；持續監控（新聞、early alert、逾期報告、限額監控）。所有交易在發放時都假設是 performing。</p>
+
+<h3>2. Structuring：貸款設計的 9 個要素（Q22） <span class="h3en">Basics of structuring</span></h3>
+<ol><li><b>Obligor</b>：誰借、有多好 → rating</li><li><b>Use of funds</b>：做甚麼 → 選擇產品</li><li><b>Amount</b>：sizing（按 affordability 或項目現金流）</li><li><b>Tenor and repayment conditions</b>：期限和攤還計劃</li><li><b>Pricing</b>：利率</li><li><b>Conditions</b>（precedent / subsequent）：放款前/後必須滿足的條件</li><li><b>Collateral</b>：抵押，降低 LGD</li><li><b>Covenants</b>：財務/非財務契約</li><li><b>Undertakings and obligations</b>：如保險、告知義務</li></ol>
+<div class="panel"><b>Mr Hua 按揭例子</b>：月收入 HKD 90,000；銀行 affordability 上限 50% → 月供最多 45,000；30 年、利率 3.375% → 最大貸款約 HKD 10m。抵押房產，按揭通常為房價的 50%–80%（首付是銀行的價值緩衝）。<br><b>原則</b>：風險越高 → appetite 越低、價格越高、條件和 covenants 越多。把信貸條件調整到與風險匹配，這就叫 <b class="en">structuring</b>。</div>
+<p><b>產品改變風險分配</b>：同等條件下 unsecured 比 secured 風險高。<b class="en">Import Letter of Credit (LC)</b>：原本出口商承擔進口商風險；用 LC 後，出口商承擔自己銀行的風險，自己銀行承擔開證行風險，開證行承擔進口商風險——讓互不認識的買賣雙方可以交易。</p>
+
+<h3>3. Project Finance 與 DSCR（Q23） <span class="h3en">Project finance and DSCR</span></h3>
+<ul>
+<li>適用資產：長期、實物、有經濟重要性、現金流可預測（發電和輸電、PPP 交通/社會基礎設施、油氣中下游管道/LNG、礦業、酒店）。</li>
+<li><b class="en">PPP (Public-Private Partnership)</b>：私人公司與政府長期合同建公共資產，私方承擔重大風險和管理責任。優點：大項目可行、推遲公共支出、私營效率、競爭降成本、風險分配高效、避免"白象工程"；缺點：複雜費時、有些項目難融資、私方只做付費的事、雙方都需經驗、難以預見所有情況。</li>
+<li>結構：Sponsors（股東）設立 <b class="en">SPV</b>（借款人），與 Lenders 簽融資協議，與 Offtaker/Government 簽收入協議（PPA 或 concession），與 Contractor（建造）、Operator（運營）、Insurance 簽合同。</li>
+<li>特點：<b>non-recourse / limited recourse</b>（項目違約不能追索股東）、長期、高槓桿、強 covenants（資訊、不得新增債務、negative pledge、不得改關鍵合同）、頻繁報告。</li>
+<li><b>Debt sizing</b>：① 由每年的 <b>DSCR</b> 決定 ② 受最大槓桿（debt / total project cost）限制，確保 sponsor 有 "skin in the game"。</li>
+</ul>
+<div class="panel"><b>DSCR = CFADS / Debt Service</b><br>CFADS（Cash Flow Available for Debt Service）= 支付運營費用、capex 和稅之後的現金；Debt service = 本金 + 利息。<br>例：CFADS 120、本息 100 → DSCR 1.2x。最低要求常見 1.2x–1.5x（base case 和 stress case 都要滿足）。財務模型用來評估可行性、按現金流定債務規模和還款計劃、做敏感性分析（GIGO：garbage in, garbage out）。</div>
+
+<h3>4. Credit risk mitigation：6 種策略 <span class="h3en">Mitigation strategies and legal terms</span></h3>
+<ol><li><b>Borrower's due diligence</b>：提前發現財務、法律、監管問題</li><li><b>Product structuring &amp; legal documentation</b></li><li><b>Collateral</b>：降低 LGD</li><li><b>Syndication and distribution</b>：把貸款份額賣給其他銀行、投資者、保險公司</li><li><b>Hedging with derivatives</b>：IRS、FX、CDS</li><li><b>Diversification</b>：限制對單一借款人、集團、國家、行業的敞口（portfolio effect）</li></ol>
+<div class="scroll"><table class="stack"><thead><tr><th>常見 legal terms</th><th>意思</th></tr></thead><tbody>
+<tr><td>Information covenants</td><td>定期或特定事件時提供資訊</td></tr>
+<tr><td>Financial covenants</td><td>流動性、償付比率、最低評級等</td></tr>
+<tr><td>Limited indebtedness</td><td>限制新增債務</td></tr>
+<tr><td>Pari passu</td><td>與其他無抵押債權人同等受償</td></tr>
+<tr><td>Negative pledge</td><td>不得把重要資產抵押給他人</td></tr>
+<tr><td>Distribution conditions</td><td>出問題時限制分紅</td></tr>
+<tr><td>Cross-default clause</td><td>其他債務違約（超過閾值）也構成本貸款 EOD</td></tr>
+<tr><td>Ownership and merger clauses</td><td>限制股權轉讓和合併</td></tr>
+</tbody></table></div>
+<p><b>衍生品</b>：<b>FX forward</b> 鎖定未來匯率（OTC）；<b>Option</b> 有權利無義務；<b>FX swap</b> 一系列不同交割日的遠期；<b>IRS</b> 浮動換固定（基準 SOFR、SONIA、HONIA/HIBOR 取代 LIBOR）；<b>naked derivatives</b> 純投機。</p>
+<div class="panel"><b>CDS（Q24）</b>：OTC 衍生品，把違約風險轉給另一方。買方定期付 premium 給賣方，參考實體違約時賣方賠付。5 年期最常見。用途：貸款人不想再增加對某借款人的風險但想保持客戶關係 → 繼續放貸並買 CDS。CDS 100bps = 每年為 $100 債券付 $1 保護費。CDS 與評級、股價負相關，對新聞反應比評級機構快得多（Lehman 2008、Credit Suisse 2023 CDS 急升）。局限：透明度、受非信用事件影響。</div>
+
+<h3>5. Credit risk monitoring（Q25） <span class="h3en">Monitoring tools</span></h3>
+<ul>
+<li>信用惡化很少一夜發生，通常是<b>漸進且可逆</b>的，可以預判和預防；多數是 top-down（市場條件觸發，弱公司先受影響），但欺詐等內部原因會快速惡化。</li>
+<li>監管關注的 8 類檢查點：① 宏觀和行業 ② 重大負面事件/訴訟 ③ 公司和盈利動態 ④ 債務水平 ⑤ 債務用途和條款 ⑥ 違規/不正常情況 ⑦ 獲取公司資訊 ⑧ 重組或清算事件。</li>
+<li>兩大工具：<b class="en">Early Alerts</b>（內部指標：credit line 使用率、credit bureau 行為工具；外部指標：股價、CDS、外部評級；欺詐偵測）和 <b class="en">Stress Test / Scenarios</b>（識別脆弱客戶並採取行動，數學方法 + 信貸團隊逐個定性評估）。</li>
+</ul>
+
+<h3>6. Provisioning 與資產分類（Q26） <span class="h3en">Provisioning, asset classification and IFRS 9</span></h3>
+<ul>
+<li>香港/內地 <b>5 級分類</b>：Pass（正常）、Special Mention（關注）、Substandard（次級）、Doubtful（可疑）、Loss（損失）。越差撥備越高，Level 5 可達貸款或預期損失的 100%。</li>
+<li><b>IAS 39 → IFRS 9</b>：從 "incurred loss"（已發生損失）模型轉為 <b>expected loss</b>（前瞻）模型。</li>
+<li>IFRS 9 金融資產分類（基於 business model 和 <b>SPPI</b> test）：Amortised cost、FVOCI、FVTPL。</li>
+</ul>
+<div class="scroll"><table class="stack"><thead><tr><th>IFRS 9 Stage</th><th>狀態</th><th>撥備</th></tr></thead><tbody>
+<tr><td>Stage 1</td><td>Performing / normal</td><td>12-month ECL</td></tr>
+<tr><td>Stage 2</td><td>Significant Increase in Credit Risk (SICR)</td><td>Lifetime ECL</td></tr>
+<tr><td>Stage 3</td><td>Non-performing / credit-impaired</td><td>Lifetime ECL（最高）</td></tr>
+</tbody></table></div>
+<p>IFRS 9 計算底層仍是 PD、LGD、EAD → 與評級和高級風險參數掛鈎。跨轄區銀行會盡量讓內部模型與監管分類一致。</p>
+
+<h3>本章術語 <span class="h3en">Key terms</span></h3>
+<table class="terms stack"><thead><tr><th>English</th><th>中文意思</th></tr></thead><tbody>
+<tr><td>Underwriting</td><td>授信/承銷：決定是否以及以甚麼條件承擔信用風險</td></tr>
+<tr><td>Structuring</td><td>交易結構設計：把條件調整到與風險匹配</td></tr>
+<tr><td>Covenant</td><td>契約條款：借款人必須遵守的財務或非財務義務</td></tr>
+<tr><td>Conditions precedent / subsequent</td><td>先決條件 / 後續條件</td></tr>
+<tr><td>Negative pledge</td><td>消極擔保：不得把資產抵押給其他債權人</td></tr>
+<tr><td>Pari passu</td><td>同等受償</td></tr>
+<tr><td>Letter of Credit (LC)</td><td>信用證：銀行代進口商承諾付款</td></tr>
+<tr><td>SBLC</td><td>備用信用證，一種擔保產品</td></tr>
+<tr><td>Project finance</td><td>項目融資：以項目自身現金流還款、對股東無追索</td></tr>
+<tr><td>SPV</td><td>特殊目的載體，只持有項目資產</td></tr>
+<tr><td>Non-recourse</td><td>無追索：違約時不能向股東追償</td></tr>
+<tr><td>PPP</td><td>政府與社會資本合作</td></tr>
+<tr><td>DSCR / CFADS</td><td>償債覆蓋率 / 可用於償債的現金流</td></tr>
+<tr><td>Syndication</td><td>銀團貸款，分銷貸款份額</td></tr>
+<tr><td>Credit Default Swap (CDS)</td><td>信用違約互換：付保費買違約保護</td></tr>
+<tr><td>Interest Rate Swap (IRS)</td><td>利率互換：固定換浮動</td></tr>
+<tr><td>SOFR / SONIA / HONIA</td><td>美元 / 英鎊 / 港元隔夜基準利率</td></tr>
+<tr><td>Early alerts</td><td>預警指標</td></tr>
+<tr><td>SICR</td><td>信用風險顯著增加（IFRS 9 Stage 2 觸發）</td></tr>
+<tr><td>IFRS 9 / IAS 39</td><td>預期損失模型 / 舊的已發生損失模型</td></tr>
+<tr><td>SPPI test</td><td>現金流是否"僅為本金和利息"</td></tr>
+</tbody></table>
+
+<h3>本章考題 <span class="h3en">Exam questions</span></h3>
+<details class="q" id="q22" data-ch="W4"><summary><span class="qn">Q22</span><span class="qt">Name and briefly explain the basic elements of credit structuring</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><p>Structuring = adjusting credit conditions to the risk level (higher risk → lower appetite, higher price, more conditions and covenants).</p><ol>
+<li><b>Obligor</b> – who is borrowing and how creditworthy (rating / PD).</li>
+<li><b>Use of funds</b> – purpose of the loan, which determines the product (mortgage, working capital, project finance…).</li>
+<li><b>Amount (sizing)</b> – based on affordability or cash-flow capacity (e.g. max instalment 50% of income; DSCR in project finance).</li>
+<li><b>Tenor and repayment conditions</b> – maturity and amortisation schedule.</li>
+<li><b>Pricing</b> – interest rate/fees reflecting the risk (risk-adjusted return).</li>
+<li><b>Conditions</b> – precedent (before drawdown) or subsequent.</li>
+<li><b>Collateral</b> – assets pledged; reduces LGD (e.g. mortgage LTV 50–80%).</li>
+<li><b>Covenants</b> – financial (ratios, min rating) and non-financial (information, negative pledge, limited indebtedness, cross-default).</li>
+<li><b>Undertakings and obligations</b> – e.g. maintaining insurance, duty to inform.</li></ol></div>
+<h4>中文理解</h4><p class="zh">記憶串：<b>誰 – 幹嘛 – 多少 – 多久 – 多貴 – 條件 – 抵押 – 契約 – 承諾</b>。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Obligor:</strong> Assessment of who is borrowing and
+their creditworthiness (Rating).</p></li>
+<li><p><strong>Use of Funds:</strong> Determining the purpose of the
+loan to select the appropriate product.</p></li>
+<li><p><strong>Amount:</strong> Sizing the loan based on affordability
+or project needs.</p></li>
+<li><p><strong>Tenor and Repayment Conditions:</strong> Defining the
+loan duration and amortization schedule.</p></li>
+<li><p><strong>Pricing:</strong> Setting the interest rate based on
+risk.</p></li>
+<li><p><strong>Conditions:</strong> Precedent or subsequent requirements
+that must be met.</p></li>
+<li><p><strong>Collateral:</strong> Assets pledged to secure the loan,
+reducing Loss Given Default (LGD).</p></li>
+<li><p><strong>Covenants:</strong> Contractual obligations (financial or
+non-financial) the borrower must adhere to.</p></li>
+<li><p><strong>Undertakings:</strong> Obligations such as maintaining
+insurance policies.</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="22">已掌握</label></div></details>
+
+<details class="q" id="q23" data-ch="W4"><summary><span class="qn">Q23</span><span class="qt">Explain what the DSCR is and how it is used in project finance structuring</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>DSCR = CFADS / Debt Service</b>, where CFADS is cash flow available for debt service (after operating expenses, capex and taxes of the period) and debt service = principal + interest of the period.</li>
+<li>It measures the project's ability to generate enough cash to cover its debt obligations. DSCR &gt; 1 means cash flow covers debt service; e.g. 1.3x gives a 30% cushion.</li>
+<li><b>Use in project finance:</b> because lending is non-recourse/limited-recourse to an SPV, repayment depends only on the project's own cash flows. Debt is <b>sized</b> so that the projected DSCR in every year stays above a minimum (typically 1.2x–1.5x, depending on revenue risk) under the base case and stress scenarios, and the repayment profile is shaped to the cash flows. Sizing is also capped by a maximum leverage (debt / total project cost) so sponsors keep skin in the game.</li>
+<li>DSCR is also used as a financial covenant (lock-up / default triggers) and in sensitivity analysis of the financial model.</li>
+</ul></div>
+<h4>中文理解</h4><p class="zh">項目融資不能找股東要錢，只能靠項目自己的現金流 → 所以用 DSCR 決定"能借多少"。兩個限制：DSCR 最低值 + 最高槓桿。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Definition:</strong> Debt Service Coverage Ratio (DSCR) =
+Cash Flow Available for Debt Service (CFADS) / Debt Service (Principal +
+Interest).</p></li>
+<li><p><strong>Usage in Project Finance:</strong></p>
+<ul>
+<li><p>It measures the project’s ability to generate enough cash flow to
+cover its debt obligations.</p></li>
+<li><p>Debt sizing is determined by ensuring the DSCR meets a minimum
+threshold (e.g., 1.2x or 1.5x) under base case and stress
+scenarios.</p></li>
+<li><p>It ensures the project is “ring-fenced” and viable based on its
+own cash flows rather than the sponsor’s balance sheet.</p></li>
+</ul></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="23">已掌握</label></div></details>
+
+<details class="q" id="q24" data-ch="W4"><summary><span class="qn">Q24</span><span class="qt">What is a credit default swap and what is it used for?</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Definition:</b> an OTC derivative that transfers the default risk of a reference entity from the protection buyer to the protection seller. The buyer pays a periodic premium (spread, e.g. quarterly); if the reference entity defaults (credit event), the seller compensates the buyer for the loss. 5-year maturities are most common. A spread of 100 bps = paying $1 a year to protect $100 of debt.</li>
+<li><b>Uses:</b> (1) <b>Hedging</b> – lenders transfer credit risk and reduce concentration; (2) <b>keeping client relationships</b> – the bank keeps lending to the client while buying protection; (3) <b>speculation</b> – naked CDS without owning the debt; (4) <b>market signal</b> – CDS spreads react faster than ratings (Lehman 2008, Credit Suisse 2023); (5) hedging CVA credit-spread risk.</li>
+<li><b>Risks/limits:</b> counterparty risk of the seller (AIG sold huge amounts of CDS on MBS, faced collateral calls and was bailed out in 2008); limited transparency; influenced by non-credit factors.</li>
+</ul><p><i>Example:</i> a bank lends HKD 100m to Company A, buys CDS protection paying HKD 1m/year; if A defaults, the CDS seller pays the loss.</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Definition:</strong> An OTC derivative contract where the
+buyer pays periodic premiums to the seller in exchange for a payoff if a
+specific reference entity (borrower) defaults.</p></li>
+<li><p><strong>Usage:</strong></p>
+<ul>
+<li><p><strong>Hedging:</strong> Lenders transfer credit risk to the CDS
+seller to protect against default losses.</p></li>
+<li><p><strong>Speculation:</strong> Investors can bet on the
+creditworthiness of an entity without owning the underlying
+debt.</p></li>
+<li><p><strong>Relationship Management:</strong> Allows a lender to
+maintain a relationship with a borrower while transferring the credit
+risk (e.g., if the lender wants to keep the client but reduce
+exposure).</p></li>
+</ul></li>
+</ul>
+<p>Example: A bank lends HKD 100m to Company A but does not want that
+much credit risk. It buys CDS protection paying HKD 1m/year. If Company
+A defaults, the CDS seller compensates the bank, so the bank keeps the
+client relationship but transfers the loss.<strong><br />
+</strong></p></div></details><label class="okc"><input type="checkbox" data-q="24">已掌握</label></div></details>
+
+<details class="q" id="q25" data-ch="W4"><summary><span class="qn">Q25</span><span class="qt">In credit risk monitoring, what are the two main tools banks use to anticipate credit deterioration?</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ol>
+<li><b>Early Alerts</b> – advance identification of deterioration through <i>internal</i> indicators (credit-line utilisation, overdues, credit bureau / behavioural tools, limit breaches, fraud detection) and <i>external</i> indicators (share price, CDS spreads, external ratings and outlooks, news).</li>
+<li><b>Stress Testing / Scenarios</b> – analysing the portfolio under adverse scenarios (historical or ad hoc) to identify vulnerable clients and act on them; a mathematical approach complemented by qualitative one-by-one assessment of the client by the credit risk team, regularly updated.</li></ol>
+<p>Rationale: deterioration is usually progressive and reversible, so a forward-looking approach allows early action and detection of SICR (IFRS 9 Stage 2), triggering re-assessment of the obligor.</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Early Alerts:</strong> Advanced identification of
+deterioration through internal indicators (credit line utilization,
+behavioral tools) and external indicators (equity prices, CDS spreads,
+external ratings, news).</p></li>
+<li><p><strong>Stress Testing / Scenarios:</strong> Analyzing portfolio
+performance under stressed market conditions (historical or ad-hoc
+scenarios) to identify vulnerable clients and assess the impact of
+adverse events.</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="25">已掌握</label></div></details>
+
+<details class="q" id="q26" data-ch="W4"><summary><span class="qn">Q26</span><span class="qt">According to IFRS 9, what are the stages of credit risk? Which implies higher provisioning?</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Stage 1 – Performing:</b> no significant increase in credit risk since origination; provision = <b>12-month ECL</b>.</li>
+<li><b>Stage 2 – Significant Increase in Credit Risk (SICR):</b> still performing but risk has increased (e.g. downgrade, 30 days past due, watch list); provision = <b>lifetime ECL</b>.</li>
+<li><b>Stage 3 – Non-performing / credit-impaired:</b> default or objective evidence of impairment (e.g. 90 days past due); provision = <b>lifetime ECL</b>, with interest recognised on the net carrying amount.</li>
+<li><b>Stage 3 implies the highest provisioning</b> (up to the full expected loss), followed by Stage 2; Stage 1 is the lowest. Moving from Stage 1 to 2 causes a "cliff effect" from 12-month to lifetime ECL.</li>
+<li>IFRS 9 replaced the IAS 39 <i>incurred-loss</i> model with a forward-looking <i>expected-loss</i> model based on PD, LGD and EAD.</li></ul></div>
+<h4>中文理解</h4><p class="zh">1 正常（12 個月 ECL）→ 2 風險顯著上升（全生命周期 ECL）→ 3 已減值（全生命周期 ECL，最高）。香港監管還有 5 級分類：Pass / Special mention / Substandard / Doubtful / Loss。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Stage 1:</strong> Normal/Performing. Low credit risk.
+Provisioning is based on 12-month Expected Credit Loss (ECL).</p></li>
+<li><p><strong>Stage 2:</strong> Significant Increase in Credit Risk
+(SICR). Provisioning is based on Lifetime ECL.</p></li>
+<li><p><strong>Stage 3:</strong> Non-Performing/Impaired.
+Credit-impaired assets. Provisioning is based on Lifetime ECL.</p></li>
+<li><p><strong>Higher Provisioning:</strong> <strong>Stage 3</strong>
+generally implies the highest level of provisioning (often close to 100%
+of the exposure or full expected loss), followed by Stage 2. Stage 1 has
+the lowest provisioning requirement.</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="26">已掌握</label></div></details>
+</section>
+
+<!-- ======================= W6 ======================= -->
+<section class="pane band" id="p-w6">
+<h2>W6 · Financial Markets and Products</h2>
+<p class="ensum"><b>In English · </b>Derivatives (forwards, futures, options, swaps) are used for hedging and speculation. After 2008 the G-20 agenda (Dodd-Frank, EMIR, Basel III) aimed at transparency, lower systemic risk and protection against market abuse, pushing standardised OTC trades into central clearing through CCPs. AIG shows what unhedged CDS selling can do.</p>
+<p class="lead">衍生品種類 → 2008 後的 OTC 監管改革 → CCP → 銀行怎麼賺錢 → AIG 案例。</p>
+<div class="qlink"><a class="chip" href="#q4">Q4 Forwards vs Futures</a><a class="chip" href="#q5">Q5 衍生品監管目標</a><a class="chip" href="#q6">Q6 CCP</a></div>
+
+<h3>1. Derivatives 基礎 <span class="h3en">Derivatives basics</span></h3>
+<ul>
+<li><b class="en">Derivative</b>：價值取決於另一個東西（<b>underlying asset</b>：股票、指數、匯率、利率、商品）價格的合約。股票本身不是衍生品。</li>
+<li>出過的事：Barings (1995)、LTCM (1998)、Enron (2001)、Lehman 和 AIG (2008)、Archegos (2021, total return swaps，CS 虧約 $5.5bn)、UK LDI (2022)。</li>
+<li>三個用途：<b>Hedging</b>、<b>Speculation</b>、<b>Better financial terms</b>（對沖過的企業融資條件更好）。Apple、AT&amp;T 用 IRS、forwards、cross-currency swaps 管理利率和匯率風險。</li>
+<li>經濟好處：降低風險、提高標的流動性、降低交易成本、價格發現、組合管理、提供市場信號。</li>
+<li><b>OTC</b>：雙方私下談、可定製；2008 前基本無監管，之後有 reporting、clearing、margin 規則。2025 年 86.6% IRD 是清算的 → OTC 成交 ≠ 雙邊清算。<b>Exchange-traded</b>：標準化合約，價格透明。</li>
+</ul>
+
+<h3>2. 四大衍生品 <span class="h3en">Forwards, futures, options, swaps</span></h3>
+<div class="scroll"><table class="stack"><thead><tr><th>類型</th><th>定義</th><th>要點</th></tr></thead><tbody>
+<tr><td><b>Forward</b></td><td>一方承諾在未來某日以約定價格買入一定量資產，另一方承諾賣出；定製，OTC</td><td>Long = 買方，Short = 賣方；spot price vs forward price。風險：credit、operational（會不會交貨）、liquidity（難以退出）</td></tr>
+<tr><td><b>Future</b></td><td>標準化的 forward，在交易所交易</td><td>標準化數量、質量、交割日期、報價；<b>margin</b>（存入 clearing house）+ <b>marking to market</b>（每日調整保證金賬戶）</td></tr>
+<tr><td><b>Option</b></td><td>持有人有權利但無義務在某日或之前以 strike price 買/賣</td><td>Call / Put；European（到期日行權）/ American（到期前隨時）；買方付 premium</td></tr>
+<tr><td><b>Swap</b></td><td>交換兩組現金流的 OTC 合約</td><td>IRS、Currency swap、Commodity、CDS、Equity、TRS</td></tr>
+</tbody></table></div>
+<div class="panel"><b>期權例題</b>：股價 $50，買 100 股 call，strike $50，premium $500。<br>• 漲到 $75：買方賺 (75−50)×100 − 500 = <b>$2,000</b>，賣方虧 $2,000（零和）。<br>• 槓桿：期權回報 2,000/500 = <b>400%</b>；直接買股票 2,500/5,000 = 50%。<br>• 跌到 $25：不行權，買方虧 $500（上限），賣方賺 $500。<br><b>Premium = Intrinsic value + Time value</b>。Call intrinsic = max(S−K,0)，Put = max(K−S,0)。波動率、期限、利率也影響 premium。<br><b>Moneyness</b>：Call ITM S&gt;K，Put ITM S&lt;K；ATM S=K。</div>
+<p><b>IRS</b>：A 付固定 3%，B 付 SOFR+50bps，名義本金 $500m 不交換；高度標準化、流動。<b>Currency swap</b>：交換不同貨幣的利息流（如 USD 5% vs JPY TONA+2%）；FX swaps/forwards 在美國免強制清算但須報告。</p>
+
+<h3>3. 監管改革（Q5） <span class="h3en">Post-2008 regulation of OTC derivatives</span></h3>
+<ul>
+<li>2008 危機暴露 OTC 市場風險沒有被緩釋 → <b>G-20（2009 Pittsburgh）</b>：① 標準化 OTC 合約在交易所/交易平台交易並通過 <b>CCP</b> 清算 ② 報告給 <b>trade repositories</b> ③ 非集中清算合約要更高 <b>capital</b> 和最低 <b>margin</b> 要求。</li>
+<li>三大目標：<b>Increase transparency</b>、<b>Mitigate systemic risk</b>、<b>Protection against market abuse</b>。</li>
+<li>核心法規：<b>Dodd-Frank Act</b>（US 2010；CFTC、SEC）、<b>EMIR</b>（EU 2012；ESMA；CCP 清算、portfolio reconciliation、報告）、<b>Basel III</b>（CCR 資本，如 <b>SA-CCR</b>）。</li>
+<li>近期：UPI / UTI / CDE 統一報告；非清算交易 IM/VM 2022 年 9 月全部實施；EMIR Refit（2024.4）、EMIR 3（2024.12，active account requirement）；香港新報告制度 2025.9.29 上線；美國國債現券強制清算 2026.12.31 起。</li>
+<li>效果：COVID 2020 期間衍生品市場運作良好；副作用：合規成本、壓力時流動性緊張、<b>CCP 集中度風險</b>。</li>
+</ul>
+
+<h3>4. CCP — Central Counterparty（Q6） <span class="h3en">Central counterparties</span></h3>
+<ul>
+<li>CCP 介入買賣雙方之間，<b>成為每個賣方的買方、每個買方的賣方</b>（<b class="en">novation</b>）。</li>
+<li>作用：減少 counterparty risk 和 liquidity risk；<b class="en">multilateral netting</b>（每個參與者只對 CCP 有一個淨頭寸）；提高市場誠信；保證業務連續性；交易後匿名。</li>
+<li>自我保護：<b>Initial margin、Variation margin、Default fund</b>；監管測試它能扛住兩個最大會員同時違約（Cover 2）。</li>
+<li>Default waterfall（W8）：違約會員的 margin → 違約會員的 default fund → CCP 自有資本 → 其他會員的 default fund。</li>
+<li>風險沒有消失，而是<b>集中在少數 CCP</b>。</li>
+</ul>
+
+<h3>5. Business models <span class="h3en">How banks make money in markets</span></h3>
+<ul>
+<li>賺錢方式：產品由大投行設計（價格 100），經過全球商業銀行（105）、本地銀行（110）到終端客戶（115），每層加價。</li>
+<li>參與清算的三種方式：<b>Indirect participant</b>（作為客戶通過 broker）、<b>Direct participant / clearing member</b>、<b>Clearing broker</b>（直接會員並為他人提供 client clearing）。</li>
+<li>四種市場結構：① Bilateral OTC（企業客戶有清算豁免，仍可做，但資本/保證金/報告要求更高）② OTC-executed, centrally cleared ③ Exchange-traded, centrally cleared ④ Exchange-traded, bilaterally cleared（實際上不存在）。</li>
+<li>對運營模式影響：報告、每日 netting、collateral management、技術投資、更快的定價和執行。</li>
+</ul>
+
+<h3>6. AIG 案例（"too big to fail"） <span class="h3en">Case study: the fall of AIG</span></h3>
+<p>AIG 大量賣出 MBS 的 CDS，認為"幾乎不用賠就能收保費"，且<b>從不在 CDS 兩邊做對沖</b>。房地產泡沫破裂 → 2008.9.15 三大評級機構下調 AIG → 交易對手追繳抵押品 + 證券借貸現金需求 + Lehman 破產 → 流動性枯竭。因與全球機構高度關聯，2008.9.16 美聯儲提供 $85bn 信貸換取 79.9% 股權；2011.1 全部還清。<b>Naked CDS</b>：買方不持有標的；EU 2012.11.1 起禁止 naked sovereign CDS。</p>
+
+<h3>本章術語 <span class="h3en">Key terms</span></h3>
+<table class="terms stack"><thead><tr><th>English</th><th>中文意思</th></tr></thead><tbody>
+<tr><td>Derivative / Underlying</td><td>衍生品 / 標的資產</td></tr>
+<tr><td>OTC (Over-the-counter)</td><td>場外交易，雙方私下協商</td></tr>
+<tr><td>Exchange-traded derivative</td><td>場內衍生品，標準化合約</td></tr>
+<tr><td>Forward / Future</td><td>遠期（定製、OTC）/ 期貨（標準化、交易所）</td></tr>
+<tr><td>Marking to market (MTM)</td><td>逐日盯市</td></tr>
+<tr><td>Margin</td><td>保證金</td></tr>
+<tr><td>Call / Put option</td><td>看漲 / 看跌期權</td></tr>
+<tr><td>Strike price / Premium</td><td>行權價 / 期權費</td></tr>
+<tr><td>Intrinsic value / Time value</td><td>內在價值 / 時間價值</td></tr>
+<tr><td>ITM / ATM / OTM</td><td>價內 / 平價 / 價外</td></tr>
+<tr><td>Total Return Swap (TRS)</td><td>總收益互換（Archegos 用的工具）</td></tr>
+<tr><td>Central Counterparty (CCP)</td><td>中央對手方</td></tr>
+<tr><td>Novation</td><td>合約更替：原合約由 CCP 接手</td></tr>
+<tr><td>Multilateral netting</td><td>多邊淨額結算</td></tr>
+<tr><td>Default fund</td><td>違約基金：會員共同出資</td></tr>
+<tr><td>Trade repository</td><td>交易數據庫，用於報告</td></tr>
+<tr><td>Dodd-Frank / EMIR</td><td>美國 / 歐盟的 OTC 衍生品監管法規</td></tr>
+<tr><td>SA-CCR</td><td>交易對手信用風險標準法</td></tr>
+<tr><td>UTI / UPI / CDE</td><td>唯一交易標識 / 唯一產品標識 / 關鍵數據要素</td></tr>
+<tr><td>Naked CDS</td><td>裸 CDS：不持有標的的 CDS</td></tr>
+<tr><td>MBS / CDO</td><td>抵押貸款支持證券 / 擔保債務憑證</td></tr>
+</tbody></table>
+
+<h3>本章考題 <span class="h3en">Exam questions</span></h3>
+<details class="q" id="q4" data-ch="W6"><summary><span class="qn">Q4</span><span class="qt">Differences between Forwards (OTC) and Futures (exchange-traded)</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><div class="scroll"><table class="stack"><thead><tr><th>Feature</th><th>Forward (OTC)</th><th>Future (exchange-traded)</th></tr></thead><tbody>
+<tr><td>Venue</td><td>Bilateral, over-the-counter</td><td>Organised exchange</td></tr>
+<tr><td>Terms</td><td>Customised (tailor-made)</td><td>Standardised: quantity, quality, delivery date/procedure, price quotes</td></tr>
+<tr><td>Counterparty risk</td><td>Yes – direct exposure to the other party</td><td>Minimal – clearing house guarantees</td></tr>
+<tr><td>Margin / settlement</td><td>Usually settled at maturity; no daily margin unless agreed (post-reform uncleared margin rules)</td><td>Initial + variation margin, daily marking-to-market</td></tr>
+<tr><td>Liquidity</td><td>Low – hard to exit early</td><td>High – easy to close out</td></tr>
+<tr><td>Transparency</td><td>Low, private</td><td>High, public prices</td></tr>
+<tr><td>Delivery</td><td>Usually physical/actual delivery</td><td>Mostly closed out before maturity</td></tr>
+</tbody></table></div>
+<p>Risks in forwards: credit risk (can the other party pay?), operational risk (will it deliver/accept delivery?), liquidity risk (finding someone to take over). <i>Example:</i> a farmer agrees to sell 500 kg of wheat at Rs.40/kg in 3 months (forward).</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Trading Venue:</strong> Forwards are traded
+Over-the-Counter (OTC/bilaterally); Futures are traded on organized
+exchanges.</p></li>
+<li><p><strong>Standardization:</strong> Forwards are customized
+contracts negotiated between parties; Futures are standardized contracts
+(quantity, quality, delivery dates, etc.</p></li>
+<li><p><strong>Counterparty Risk:</strong> Forwards carry
+counterparty/credit risk; Futures have minimal counterparty risk due to
+the clearing house involvement.</p></li>
+<li><p><strong>Liquidity/Margin:</strong> Futures require margins
+(initial and variation) and daily marking-to-market; Forwards generally
+do not involve daily margining unless specified.</p></li>
+<li><p><strong>Flexibility:</strong> Forwards offer flexibility in
+terms; Futures offer less flexibility but higher liquidity and
+transparency.</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="4">已掌握</label></div></details>
+
+<details class="q" id="q5" data-ch="W6"><summary><span class="qn">Q5</span><span class="qt">Key objectives of the existing regulations for derivatives</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><p>After the 2008 crisis showed OTC derivative risks were not mitigated, the G-20 (2009) reform agenda — implemented through Dodd-Frank (US), EMIR (EU) and Basel III — has three objectives:</p><ol>
+<li><b>Increase transparency</b> – all OTC contracts reported to trade repositories (now with UTI/UPI/CDE standards) so regulators see exposures.</li>
+<li><b>Mitigate systemic risk</b> – standardised OTC derivatives traded on exchanges/platforms and cleared through CCPs; non-centrally cleared contracts subject to higher capital and minimum (initial and variation) margin requirements; reduces counterparty credit risk and interconnectedness.</li>
+<li><b>Protect against market abuse</b> – fair and orderly markets.</li></ol>
+<p>Result: derivatives markets performed well during COVID-2020; challenges remain in compliance costs, liquidity in stress and CCP concentration.</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Increase Transparency:</strong> Through mandatory
+reporting to trade repositories.</p></li>
+<li><p><strong>Mitigate Systemic Risk:</strong> By promoting central
+clearing and reducing bilateral exposures.</p></li>
+<li><p><strong>Protection against Market Abuse:</strong> Ensuring fair
+and orderly markets.</p></li>
+<li><p><strong>Reduce Counterparty Credit Risk:</strong> Through central
+clearing, margin requirements, and capital charges.</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="5">已掌握</label></div></details>
+
+<details class="q" id="q6" data-ch="W6/W8"><summary><span class="qn">Q6</span><span class="qt">CCPs: definition and role</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Definition:</b> a central counterparty is a clearing house that interposes itself between the counterparties of a trade: once the trade is agreed, the CCP becomes the buyer to every seller and the seller to every buyer (novation), guaranteeing settlement of obligations.</li>
+<li><b>Role:</b> (1) limit and reduce counterparty credit risk and liquidity risk; (2) multilateral netting – each member has one net exposure to the CCP; (3) increase market integrity and transparency; (4) ensure business continuity; (5) guarantee post-trade anonymity.</li>
+<li><b>Protection:</b> initial margin, variation margin and a default fund; regulators test survival of the default of its two largest members. Default waterfall: defaulter's margin → defaulter's default-fund contribution → CCP's own capital → other members' contributions.</li>
+<li><b>Caveat:</b> risk is concentrated in a few CCPs (systemically important).</li></ul>
+<p><i>Example:</i> Bank A and Company X both face CCP HK; if X defaults, the CCP still pays A and absorbs the loss with X's margin and the default fund.</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Definition:</strong> A Central Counterparty (CCP) is an
+entity that interposes itself between buyers and sellers in a
+transaction, becoming the buyer to every seller and the seller to every
+buyer (novation).</p></li>
+<li><p><strong>Role:</strong></p>
+<ul>
+<li><p>Limit and reduce counterparty and liquidity risk.</p></li>
+<li><p>Increase market integrity and business continuity.</p></li>
+<li><p>Ensure anonymity post-contract.</p></li>
+<li><p>Perform multilateral netting to reduce gross exposures.</p></li>
+<li><p>Protect itself using Initial Margin, Variation Margin, and
+Default Funds.</p></li>
+</ul></li>
+</ul>
+<p>Example: Instead of Bank A worrying whether Company X will pay, both
+trade with CCP HK. If Company X defaults, CCP HK pays Bank A anyway and
+absorbs the loss using its default fund.</p></div></details><label class="okc"><input type="checkbox" data-q="6">已掌握</label></div></details>
+</section>
+
+<!-- ======================= W7 ======================= -->
+<section class="pane band" id="p-w7">
+<h2>W7 · Market Risk</h2>
+<p class="ensum"><b>In English · </b>Market risk is the risk of losses from movements in market prices. The chapter covers risk factors and types, the Global Markets value chain, the evolution of metrics from positions to VaR, stress testing and Expected Shortfall, VaR methods and limits, and the FRTB and HKMA CA-S-10 rules.</p>
+<p class="lead">市場風險因子與類型 → Global Markets 的運營模式（value chain）→ 度量（VaR、stress、ES）→ 監控（limits）→ 監管（FRTB、CA-S-10）。這一講有 4 道題，是重點。</p>
+<div class="qlink"><a class="chip" href="#q7">Q7 Value chain</a><a class="chip" href="#q8">Q8 指標演進</a><a class="chip" href="#q9">Q9 VaR</a><a class="chip" href="#q10">Q10 因子與類型</a></div>
+
+<h3>1. 定義、因子、類型、原則 <span class="h3en">Definition, factors, types, principles</span></h3>
+<p><b class="en">Market risk</b>（Basel MAR10.1）：表內外頭寸因市場價格變動而產生損失的風險。</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Market risk factors（外部變量）</th><th>Market risk types（損失如何發生）</th></tr></thead><tbody>
+<tr><td>Interest rate</td><td>Price risk：價格不利方向變動</td></tr>
+<tr><td>FX</td><td>Volatility risk：波動率變化（主要影響期權等非線性產品）</td></tr>
+<tr><td>Equity prices</td><td>Correlation risk：因子間相關性改變（壓力下相關性趨向 1）</td></tr>
+<tr><td>Commodity prices</td><td>Liquidity risk：無法以接近市價建倉/平倉（FRTB 用 10–120 天 liquidity horizon）</td></tr>
+<tr><td>Credit spread（不含政府債）</td><td></td></tr>
+</tbody></table></div>
+<p><b>管理原則</b>：高層參與；風險職能獨立於業務；全面計量；限制承擔風險；風險分析與控制；制定政策程序；方法論定義與評估。<b>三道防線</b>：Business → Risk → Internal Audit（IIA 2020 Three Lines Model 把 Board 放在上方）。</p>
+<p><b>範圍</b>：Trading Book + Banking Book 中的 <b>Bond Portfolio</b>（AFS/FVOCI）。按攤餘成本持有的債券（HTM）不 mark-to-market，歸 IRRBB 管。業務類型：No open position（back-to-back、active hedging）vs Open position（trading）。</p>
+
+<h3>2. Operating model：Business Value Map（Q7） <span class="h3en">The Global Markets value chain</span></h3>
+<p>Business Value Map 四要素：<b>Value Chain</b>（實現業務目標的功能）、<b>Products &amp; services</b>（cash equity、listed/OTC derivatives、structured products、custody）、<b>Clients</b>（institutional、corporate）、<b>Other stakeholders</b>（regulators、counterparties、Accounting &amp; Finance、Market Risk、CCR、ALM、Legal &amp; Compliance、IT）。</p>
+<div class="scroll"><table class="stack"><thead><tr><th>階段</th><th>功能</th><th>做甚麼</th></tr></thead><tbody>
+<tr><td>Pre-deal</td><td>Research and analysis</td><td>市場研究（趨勢、競爭對手）、給客戶建議、client onboarding</td></tr>
+<tr><td>Pre-deal</td><td>Design of operations</td><td>產品結構設計、IPO/block trading、定價/估值模型開發、系統配置</td></tr>
+<tr><td>Deal</td><td>Sales</td><td>交易執行、作為衍生品對手方、經紀、配售</td></tr>
+<tr><td>Deal</td><td>Position management</td><td>管理客戶交易和自營產生的風險（sensitivities）、metrics、監控</td></tr>
+<tr><td>Post-deal</td><td>Post-deal services</td><td>報告、novation 和合約變更、客戶量/費用分析、clearing &amp; custody</td></tr>
+</tbody></table></div>
+<p><b>Supporting functions</b>：Booking and affirmation（錄入、確認、結算）；Reconciliation and accounting（會計 P/L vs 管理 P/L 對賬）；Collateral management（margin call 驗證與管理）；Custody and settlement (own account)。</p>
+<p><b>Market Risk 部門活動</b>：risk reporting（遵循 BCBS 239）、limit monitoring、comprehensive risk analysis、methodologies &amp; model validation、risk policies &amp; governance（risk appetite、limits、新產品審批）、market data validation、<b>P/L validation</b>（IPV、P/L explain）、infrastructure、支持其他部門。<br><b>估值流程</b>：識別估值方法（Treasury）→ 驗證方法（Analytics/Market Risk）→ 每日計算公允價值（Middle Office）→ 獨立價格驗證 IPV（Product Control，必須獨立於 risk-taking unit）。</p>
+
+<h3>3. 度量：指標的演進（Q8） <span class="h3en">Evolution of market risk metrics</span></h3>
+<div class="scroll"><table class="stack"><thead><tr><th>階段</th><th>指標</th></tr></thead><tbody>
+<tr><td>1. Positions</td><td>FX position、equity position、fixed income notional</td></tr>
+<tr><td>2. Sensitivities</td><td>Duration、convexity、Greeks（delta、gamma、vega）；PV01、CS01</td></tr>
+<tr><td>3. P/L</td><td>Management P/L、accounting P/L（stop-loss limits）</td></tr>
+<tr><td>4. Value at Risk</td><td>Parametric、historical simulation、Monte Carlo；full revaluation vs sensitivities approach</td></tr>
+<tr><td>5. Stress testing</td><td>Stressed VaR（Basel 2.5）、<b>Expected Shortfall</b>（FRTB 取代 VaR 和 SVaR 用於監管資本）、market-wide / institution-specific / combined scenarios</td></tr>
+<tr><td>6. Economic capital</td><td>RWA（監管資本）、各業務的經濟資本消耗</td></tr>
+</tbody></table></div>
+<p><b>PV01</b>：利率上升 1bp 的債券價值變化（例：8.5% 時 1,032.81 → 9.5% 時 968.61，PV01 ≈ 0.64）；<b>CS01</b>：信用利差上升 1bp 的價值變化。它們也是 FRTB 標準法的 delta 輸入。P/L 限額只對虧損設限，盈利再大也不觸發——所以可能風險很大卻看不出來。</p>
+
+<h3>4. VaR（Q9） <span class="h3en">Value at Risk</span></h3>
+<div class="panel"><b>定義</b>：在給定時間期限和置信水平下，組合損失不會超過的金額（"normal" market movements 下）。三要素：<b>損失金額、時間期限、置信水平</b>。<br>例：$100m 組合，95% 置信度、1 天 VaR = $20m → 20 天裏有 19 天損失小於 $20m，就是分布左尾 5% 的分界點。<br>1996 年 Basel 允許用內部 VaR 模型計算市場風險資本（1997 底生效）。</div>
+<div class="scroll"><table class="stack"><thead><tr><th>方法</th><th>做法</th><th>優點</th><th>缺點</th></tr></thead><tbody>
+<tr><td><b>Historical simulation</b></td><td>用過去 N 天市場因子的實際變動作用於當前組合，排序 P/L，取 1% 分位損失</td><td>假設少、能處理期權、易向高管解釋</td><td>依賴歷史；未來與過去不同時會誤導；難做 what-if</td></tr>
+<tr><td><b>Parametric (variance-covariance)</b></td><td>假設因子服從正態分布；<b>risk mapping</b> 到標準化頭寸；用標準差和相關性算組合方差</td><td>計算快、實施容易</td><td>正態假設、肥尾低估；期權處理差；難解釋</td></tr>
+<tr><td><b>Monte Carlo</b></td><td>選定統計分布，用隨機數生成 N（&gt;1,000–10,000）個情景，重估組合，排序取分位</td><td>能處理期權、靈活做 what-if</td><td>計算量大、慢、難解釋</td></tr>
+</tbody></table></div>
+<p><b>優點</b>：一個數概括風險、易理解、衡量總風險、便於監控、可 <b>back-test</b>（99%、250 天：0–4 次例外 green，5–9 yellow，≥10 red）。<br><b>局限</b>：不是 "worst case"（每年預期 2–3 次超過 1 天 1% VaR）；不告訴你超過 VaR 後虧多少；不能把降低 VaR 當成風險管理的中心；尾部損失可能遠大於 3 倍 VaR。</p>
+<p><b>Stressed VaR</b>：用壓力期（如 2008）數據替換當前數據算 VaR（Basel 2.5 加入資本要求）。<b>Stress test</b>：用歷史或 ad hoc 情景重估組合；<b>reverse stress test</b>：從一個設定的壞結果（如資本跌破最低要求）倒推哪些情景會導致它。</p>
+<p><b>Top management 指標</b>：Trading book VaR（10 天 99%，佔 Tier 1 %）、Bond portfolio VaR（250 天 99%）、Trading book Stressed VaR、Bond portfolio stress test、利率上升 100bp 對 bond portfolio 影響、信用利差上升 100bp 影響、Trading book 和 bond portfolio YTD MTM 結果。給每個指標設刻度並加權 → Market Risk Indicator（進入 GRI）。<br><b>Limits</b>：positions、sensitivities（PV01、CS01、Greeks）、VaR、stress testing / stressed VaR、MTM stop losses、counterparty limits；以及超限處理。</p>
+
+<h3>5. 監管：FRTB 與 CA-S-10 <span class="h3en">Regulation: FRTB and CA-S-10</span></h3>
+<ul>
+<li><b class="en">FRTB</b>（Fundamental Review of the Trading Book，2016 發布、2019 修訂，Basel 生效 2023.1；HK 2025.1，EU/UK 2027，US 待定）。</li>
+<li><b>Trading/Banking book 邊界</b>基於交易意圖（trading intent），有推定清單，嚴格限制賬戶間轉移，防止監管套利。</li>
+<li><b>SA</b>（sensitivity-based：delta/vega/curvature + default risk charge + residual risk add-on）或 <b>IMA</b>（按 trading desk 審批，需通過 <b>P&amp;L attribution test</b> 和 <b>back-testing</b>；用 IMA 也要算 SA 作後備）。</li>
+<li><b>Expected Shortfall 97.5%</b> 取代 VaR + Stressed VaR：超過 VaR 時的平均損失，更好捕捉尾部（例：VaR 99% = $37m、最大損失 $62.6m、ES = $48m）；校準到最嚴重的 12 個月壓力期（數據回溯到 2007）；<b>liquidity horizon 10–120 天</b>（ES × √(LH/10)：minor currencies ×1.41，IG 信用利差 ×2，利率期權 ×2.45，信用利差波動率 ×3.46）；限制分散化收益；non-modellable risk factors 需要壓力情景資本。</li>
+<li>趨勢：從內部模型轉向標準法；output floor（50%→72.5%）限制內部模型的資本優勢。</li>
+<li><b>HKMA CA-S-10</b>（Fair Value Practices，V.3 2024.12）：governance、policies、valuation control、<b>IPV 至少每月一次</b>；優先使用可觀察輸入（Level 3 優先級最低）；prudent valuation adjustments（流動性差、複雜、集中、過時頭寸、模型風險等）；若 prudent value 低於財報價值，從 CET1 扣除；職責分離（risk-taking unit 與價格驗證分開）。</li>
+</ul>
+
+<h3>本章術語 <span class="h3en">Key terms</span></h3>
+<table class="terms stack"><thead><tr><th>English</th><th>中文意思</th></tr></thead><tbody>
+<tr><td>Trading book / Banking book</td><td>交易賬簿（短期交易意圖，每日公允價值）/ 銀行賬簿（長期持有）</td></tr>
+<tr><td>Value at Risk (VaR)</td><td>在險價值：一定期限和置信度下的最大預期損失</td></tr>
+<tr><td>Historical simulation</td><td>歷史模擬法</td></tr>
+<tr><td>Parametric / Variance-covariance</td><td>參數法 / 方差-協方差法（假設正態）</td></tr>
+<tr><td>Monte Carlo simulation</td><td>蒙特卡洛模擬法</td></tr>
+<tr><td>Back-testing</td><td>回測：比較 VaR 與實際 P/L 的例外次數</td></tr>
+<tr><td>Stressed VaR</td><td>壓力 VaR：用壓力期數據計算</td></tr>
+<tr><td>Expected Shortfall (ES)</td><td>預期短缺：超過 VaR 時的平均損失（FRTB 97.5%）</td></tr>
+<tr><td>Reverse stress test</td><td>反向壓力測試：從壞結果倒推情景</td></tr>
+<tr><td>Sensitivities / Greeks</td><td>敏感度；期權希臘字母 delta、gamma、vega</td></tr>
+<tr><td>PV01 / CS01</td><td>利率 / 信用利差變動 1bp 的價值變化</td></tr>
+<tr><td>Duration / Convexity</td><td>久期（價格對利率的一階敏感度）/ 凸性</td></tr>
+<tr><td>FRTB</td><td>交易賬簿基本審查，新市場風險資本框架</td></tr>
+<tr><td>Liquidity horizon</td><td>流動性期限：壓力下平倉所需時間（10–120 天）</td></tr>
+<tr><td>P&amp;L attribution test</td><td>損益歸因測試：風險模型能否解釋實際 P&amp;L</td></tr>
+<tr><td>IPV (Independent Price Verification)</td><td>獨立價格驗證</td></tr>
+<tr><td>Product Control</td><td>產品控制，負責 P/L 和 IPV，獨立於交易</td></tr>
+<tr><td>Front / Middle / Back office</td><td>前台交易 / 中台風控與確認 / 後台結算</td></tr>
+<tr><td>BCBS 239</td><td>巴塞爾風險數據匯總與報告原則</td></tr>
+<tr><td>Output floor</td><td>產出下限：內部模型資本不得低於標準法的一定比例</td></tr>
+</tbody></table>
+
+<h3>本章考題 <span class="h3en">Exam questions</span></h3>
+<details class="q" id="q7" data-ch="W7"><summary><span class="qn">Q7</span><span class="qt">Key functions in the Global Markets value chain</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><p>The value chain contains the functions related to the business cycle that enable the business objectives:</p>
+<ul><li><b>Pre-deal</b><br>– <b>Research and analysis:</b> market studies (trends, competitors), analysis of corporates and FIs, recommendations to clients, client onboarding.<br>– <b>Design of operations:</b> product structuring, corporate banking operations (IPOs, block trades), pricing/valuation model development and system configuration.</li>
+<li><b>Deal</b><br>– <b>Sales:</b> execution, brokerage, placement, acting as counterparty in derivatives.<br>– <b>Position management:</b> managing risks (sensitivities) from client operations and proprietary trading; metrics and monitoring.</li>
+<li><b>Post-deal</b><br>– <b>Post-deal services:</b> client reporting, novation and contract changes, analysis of volumes and fees, clearing and custody for clients.</li></ul>
+<p>Supported by <b>supporting functions</b> (booking &amp; affirmation, reconciliation &amp; accounting, collateral management, custody &amp; settlement for own account) and <b>stakeholders</b> (regulators, counterparties/CCPs, Finance, Market Risk – limits and P/L validation, Counterparty Credit Risk – credit approval, ALM – liquidity pricing, Legal &amp; Compliance, IT).</p>
+<p><i>Example:</i> a corporate wants an FX hedge: Research recommends it (pre-deal), Sales executes the forward (deal), the position is risk-managed, Middle/Back Office confirm and settle, Risk monitors the exposure daily (post-deal).</p></div>
+<h4>中文理解</h4><p class="zh">注意：你的 Exam Preparation 文檔把 value chain 寫得不準確。課件原樣是 <b>Pre-deal（Research &amp; analysis、Design of operations）→ Deal（Sales、Position management）→ Post-deal（Post-deal services）</b>，booking、reconciliation、collateral、custody 屬於 supporting functions。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><p class="refnote">⚠ 和課件不一致：課件的 value chain 是 Pre-deal（Research &amp; analysis、Design of operations）→ Deal（Sales、Position management）→ Post-deal（Post-deal services）；booking、reconciliation、collateral management 屬於 supporting functions。以上面的答案為準。</p><div class="refbody"><ul>
+<li><p>Pre-Deal: Research and Analysis, Design of Operations,
+Sales/Execution, Position Management, Post-deal services
+(Clearing/Custody), and Supporting Functions (Booking, Reconciliation,
+Collateral Management).</p></li>
+</ul>
+<p>Example: A corporate client wants an FX hedge. Research recommends it
+(pre-deal); Sales books the forward at today’s rate (deal); Middle
+Office confirms and settles it, and Risk tracks the exposure daily
+(post-deal).</p></div></details><label class="okc"><input type="checkbox" data-q="7">已掌握</label></div></details>
+
+<details class="q" id="q8" data-ch="W7"><summary><span class="qn">Q8</span><span class="qt">Evolution in metrics for Market Risk</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><p>Metrics have become increasingly sophisticated:</p><ol>
+<li><b>Positions</b> – FX and equity positions, fixed-income notional (simple, no risk measure).</li>
+<li><b>Sensitivities</b> – duration, convexity, PV01, CS01, option Greeks (delta, gamma, vega).</li>
+<li><b>P/L</b> – management and accounting P/L, stop-loss limits.</li>
+<li><b>Value at Risk</b> – one number for total risk at a confidence level (parametric, historical simulation, Monte Carlo); internal models allowed by Basel 1996.</li>
+<li><b>Stress testing</b> – Stressed VaR (Basel 2.5), stress scenarios (market-wide, institution-specific, reverse stress tests) and <b>Expected Shortfall</b>, which under FRTB replaces VaR and Stressed VaR for regulatory capital (97.5%, liquidity horizons 10–120 days) because it captures tail risk.</li>
+<li><b>Economic capital</b> – RWA/regulatory capital and capital consumption per business.</li></ol>
+<p>Direction of regulation: from internal models towards sensitivity-based standardised approaches and output floors.</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Sensitivities/P&amp;L:</strong> Early simple measures
+like position sizes and P&amp;L.</p></li>
+<li><p><strong>Value at Risk (VaR):</strong> Became the core metric
+(parametric, historical simulation, Monte Carlo).</p></li>
+<li><p><strong>Stress Testing/Stressed VaR:</strong> Added to capture
+tail risks beyond normal market movements.</p></li>
+<li><p><strong>Expected Shortfall (ES):</strong> Under FRTB (Fundamental
+Review of the Trading Book), ES replaces VaR and Stressed VaR for
+regulatory capital, as it better captures tail risk.</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="8">已掌握</label></div></details>
+
+<details class="q" id="q9" data-ch="W7"><summary><span class="qn">Q9</span><span class="qt">VaR: definition and approaches</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Definition:</b> VaR is a statistical measure of the loss a portfolio is not expected to exceed over a given time horizon at a specified confidence level, under normal market conditions. Three elements: loss amount, horizon, confidence level. E.g. 1-day 99% VaR of HKD 20m: on 99 days out of 100 the loss is below HKD 20m.</li>
+<li><b>Historical simulation:</b> apply the actual changes in market factors over the last N days to the current portfolio, rank the P/Ls and take the loss at the chosen percentile. Few assumptions, handles options, easy to explain; but backward-looking.</li>
+<li><b>Parametric (variance-covariance):</b> assumes market factors are (multivariate) normal; map positions to standard risk factors and use volatilities and correlations to compute the portfolio standard deviation. Fast, but poor for options and fat tails.</li>
+<li><b>Monte Carlo simulation:</b> choose a statistical distribution for factors, generate thousands of random scenarios, revalue the portfolio and take the percentile. Flexible, handles non-linear products and what-if; computationally heavy and hard to explain.</li>
+<li><b>Limitations:</b> not a worst case; says nothing about the size of losses beyond VaR (→ Expected Shortfall); model and data dependent; validated by back-testing (0–4 exceptions in 250 days = green zone).</li></ul></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Definition:</strong> A statistical technique measuring
+the maximum potential loss of a portfolio over a given time horizon with
+a specified confidence level (e.g., 99% confidence, 10-day
+horizon).</p></li>
+<li><p><strong>Approaches:</strong></p>
+<ul>
+<li><p><strong>Historical Simulation:</strong> Uses historical market
+data changes applied to current portfolio.</p></li>
+<li><p><strong>Parametric (Variance-Covariance):</strong> Assumes normal
+distribution of market factors.</p></li>
+<li><p><strong>Monte Carlo Simulation:</strong> Generates random
+scenarios based on assumed statistical distributions.</p></li>
+</ul></li>
+</ul>
+<p>Example: “Our trading book VaR is HKD 20m at 99% over 1 day.”
+Meaning: 99 days out of 100 we lose less than HKD 20m; on 1 day we may
+lose more.</p>
+<p><strong><br />
+</strong></p></div></details><label class="okc"><input type="checkbox" data-q="9">已掌握</label></div></details>
+
+<details class="q" id="q10" data-ch="W7"><summary><span class="qn">Q10</span><span class="qt">Market risk factors and market risk types</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><p><b>Market risk factors</b> – external variables whose changes trigger the different types of market risk:</p><ul>
+<li><b>Interest rates</b> – yield-curve moves affect bonds, loans, derivatives.</li><li><b>FX rates</b> – foreign-currency positions.</li><li><b>Equity prices</b> – shares and indices.</li><li><b>Commodity prices</b> – oil, metals, agricultural products.</li><li><b>Credit spreads</b> – spread over risk-free rate of an issuer (government bonds excluded).</li></ul>
+<p><b>Market risk types</b> – the ways losses materialise:</p><ul>
+<li><b>Price risk</b> – adverse directional move in prices.</li><li><b>Volatility risk</b> – change in volatility, mainly for options/non-linear products.</li><li><b>Correlation risk</b> – change in relationships between factors; correlations move toward 1 in stress and diversification disappears.</li><li><b>Liquidity risk</b> – inability to enter/unwind positions near market price; captured in FRTB by liquidity horizons of 10–120 days.</li></ul>
+<p><i>Example:</i> rates +1% (factor) → 10-year bond falls (price risk); if you sold options and volatility doubles you lose even with unchanged prices (volatility risk).</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><p>Market Risk Factors (External variables whose changes trigger the
+different types of Market Risk)</p>
+<ul>
+<li><p><strong>Interest rate</strong>: Movements in the yield curve
+affect the value of fixed income instruments, loans and
+derivatives.</p></li>
+<li><p><strong>FX (Foreign exchange)</strong>: Currency fluctuations
+impact positions denominated in foreign currencies.</p></li>
+<li><p><strong>Equity prices</strong>: Changes in share prices or equity
+indices affect equity exposures.</p></li>
+<li><p><strong>Commodity prices</strong>: Movements in prices of
+physical goods (oil, metals, agricultural products).</p></li>
+<li><p><strong>Credit spread</strong>: Widening or narrowing of the
+spread over the risk-free rate for a given issuer (government bonds are
+excluded from credit spread scope).</p></li>
+</ul>
+<p>Market Risk Types (the ways in which losses can materialise)</p>
+<ul>
+<li><p><strong>Price risk</strong>: Loss arising from an adverse
+directional movement in the price of an instrument or underlying factor.
+This is the most direct form of market loss.</p></li>
+<li><p><strong>Volatility risk</strong>: Loss arising from changes in
+the volatility of market factors. This matters mainly for options and
+other non-linear products, where the value depends on expected future
+volatility rather than only the direction of the underlying.</p></li>
+<li><p><strong>Correlation risk</strong>: Loss arising from a change in
+the relationship between two or more market factors. Relevant for
+portfolios where diversification benefits depend on assumed
+correlations; correlations tend to break down and move toward one during
+stress.</p></li>
+<li><p><strong>Liquidity risk</strong>: Loss arising from the inability
+to enter into or unwind positions at or near the prevailing market
+price. Under FRTB this is captured explicitly through variable liquidity
+horizons (10 to 120 days depending on the risk factor), so less liquid
+positions attract higher capital.</p></li>
+</ul>
+<p>Example: Rates rise 1% (factor = interest rate) and your 10-year bond
+falls in value (type = price risk). Separately, if you sold options and
+market volatility doubles, you lose even though prices did not move
+(type = volatility risk).</p></div></details><label class="okc"><input type="checkbox" data-q="10">已掌握</label></div></details>
+</section>
+
+<!-- ======================= W8 ======================= -->
+<section class="pane band" id="p-w8">
+<h2>W8 · Counterparty Credit Risk &amp; CVA</h2>
+<p class="ensum"><b>In English · </b>Counterparty credit risk arises on OTC derivatives and SFTs; it is bilateral, market-driven and long-dated. CVA is its market price (exposure × PD × LGD). Exposure is reduced by netting, collateral, variation and initial margin and central clearing. Basel IV added a CVA capital charge aligned with FRTB because most crisis losses came from CVA, not defaults.</p>
+<p class="lead">CCR 是信用風險 + 市場風險的結合。CVA 是 CCR 的"價格"。緩釋工具：netting、collateral、margin、central clearing。</p>
+<div class="qlink"><a class="chip" href="#q11">Q11 CCR 與 CVA 特徵</a><a class="chip" href="#q12">Q12 Basel IV CVA 理由</a><a class="chip" href="#q13">Q13 Netting/collateral/margin</a></div>
+
+<h3>1. 為甚麼 CCR 重要 <span class="h3en">Why CCR matters</span></h3>
+<ul>
+<li>CCR 定義：交易對手在合約到期前違約、不能支付全部款項的風險。</li>
+<li>與普通 credit risk 的區別：① 對象是 <b>OTC 衍生品、repo 和 SFT</b>，敞口難算 ② <b>bilateral</b>：對銀行可能是資產也可能是負債 ③ 按公允價值計量，市場波動導致 P&amp;L 波動。</li>
+<li>重要性的 4 個原因：OTC 交易量激增（2025 底名義 ~$845tn，總市值 $22.8tn，淨額後信用敞口 $3.4tn）；2007–09 信任危機與極端波動；OTC 是系統性風險源；銀行和監管都沒處理好 CCR。</li>
+<li>危機中約 <b>2/3 的 CCR 損失來自 CVA</b>（信用利差擴大、評級遷移），只有約 1/3 來自實際違約 → Basel III 新增 CVA 資本要求（CCR 資本約翻倍）。</li>
+<li><b>Archegos 2021</b>：大量押注少數股票（用多家銀行資金，TRS），股價下跌後無法滿足 margin call 而違約，銀行合計虧 &gt;$10bn，CS 約 $5.5bn。這是 CCR 而不是操作風險；保證金要得少、反應慢的銀行虧得更多。</li>
+</ul>
+
+<h3>2. Exposure 度量 <span class="h3en">Measuring exposure</span></h3>
+<ul>
+<li><b>Exposure</b> = 合約對你有正價值時對方欠你的錢，<b>永遠不為負</b>（max(value, 0)）。小麥例子：$40 買入，價格漲到 $50 → exposure $1,000；跌到 $30 → exposure 0。</li>
+<li><b>Current exposure</b>：今天的正價值。<b>Expected Exposure (EE)</b>：模擬大量未來情景，負值設 0，取平均。<b>Potential Future Exposure (PFE)</b>：在給定置信度（如 95%）下的最大敞口（不是最壞情況）。貼現後的 EE 用於 CVA。</li>
+<li>Exposure profile：<b>IRS</b> 先升後降到 0（剩餘付款越來越少）；<b>currency forward</b> 一直上升到到期（不確定性隨時間增長）。</li>
+</ul>
+
+<h3>3. CVA <span class="h3en">Credit Valuation Adjustment</span></h3>
+<div class="panel"><b>CVA = 無風險組合價值 − 考慮對手違約後的實際價值</b> = CCR 的市場價值。<br>簡化：<b>CVA = Exposure × PD × LGD</b>。例：$1,000,000 × 2% × 60% = <b>$12,000</b>（100 次裏 2 次虧 $600k，平均 $12k）→ 銀行至少要多收 $12k 或預留。<br>CVA 是 fair value 的一部分（IFRS 13），屬於 XVA 家族；準確的 CVA 定價是競爭力的關鍵；CVA 管理是 CCR 控制的第一道防線。<br>CCR 關注 exposure（EE、PFE）；CVA 在 exposure 之外加上 PD 和 LGD。</div>
+<p><b>CCR 管理五件事</b>：Pricing (CVA)、Risk mitigants、Limits（PFE vs 限額，新交易超限需審批）、Valuation adjustment、Capital（UL 由資本覆蓋，EL 由 CVA 價格覆蓋）。BCBS 2024.12 指引（CRI40，Archegos 之後）：due diligence、credit risk mitigation、measurement &amp; limits、governance。</p>
+
+<h3>4. 緩釋工具（Q13） <span class="h3en">Netting, collateral, margin, clearing</span></h3>
+<div class="scroll"><table class="stack"><thead><tr><th>工具</th><th>解釋</th><th>例子</th></tr></thead><tbody>
+<tr><td><b>Netting</b></td><td>違約時把與同一對手的所有合約加總成一個淨額，正負抵消。<b>需要法律有效</b>（各國 legal opinion；中國大陸 2022.8.1 期貨和衍生品法起承認）</td><td>+40 −25 +10：無 netting 敞口 50，有 netting 25</td></tr>
+<tr><td><b>Collateral</b></td><td>對手交付的現金或高質量債券作為擔保，像租房押金；每日調整（margin call）；風險資產有 <b>haircut</b></td><td>欠 $100、押品 $80 → 最多虧 $20；現金 0%、國債 2%、股票 15% haircut</td></tr>
+<tr><td><b>Variation margin (VM)</b></td><td>覆蓋<b>今天</b>欠的金額，每日重算交換</td><td>價值 $8m、持有 $5m → call $3m；次日降到 $6.4m → 退回 $1.6m</td></tr>
+<tr><td><b>Initial margin (IM)</b></td><td>開始時額外緩衝，覆蓋對手違約到平倉期間（幾天）價格變動的潛在未來敞口</td><td>—</td></tr>
+<tr><td><b>Central clearing</b></td><td>CCP 介入，敞口變為對 CCP</td><td>—</td></tr>
+<tr><td><b>Hedging</b></td><td>買保護對沖 CVA 變化（CDS）</td><td>—</td></tr>
+</tbody></table></div>
+<p>每日 margin 四步：Value → Compare → Call → Deliver（通常下一工作日；有爭議的部分先付無爭議金額）。<b>Missed margin call</b> 是嚴重警告信號，可視為違約；margin 也是 liquidity risk（價格下跌時大量 call 同時到來）。BCBS-IOSCO 要求非集中清算衍生品也交換 IM 和 VM，目的是阻止一家失敗傳染並鼓勵集中清算。</p>
+
+<h3>5. 監管：Basel III → Basel IV CVA（Q12） <span class="h3en">CVA regulation: Basel III to Basel IV</span></h3>
+<ul>
+<li>Basel III CVA 資本：捕捉 OTC 衍生品（及重大的公允價值 SFT）因<b>對手信用利差變化</b>導致的損失。例：銀行 A 與 B 有 IRS（對 A 是資產），B 信用惡化但未違約 → IRS 價值下降，A 虧損；若最終沒違約，損失會在到期前回補。</li>
+<li><b>DVA</b>：從對手角度的 CVA；銀行自己信用變差，負債價值下降反而記收益。會計上總損失 = CVA − DVA；<b>監管 CVA 排除自身違約效應，DVA 不適用</b>。</li>
+<li><b>Basel IV</b>（2017.12 finalisation of Basel III）：信用、市場、操作、CVA 風險資本大改 + output floor；2023.1.1 生效（output floor 逐步到 2028）。CVA 框架 MAR50（2017.12，2020.7 修訂）：<b>與新市場風險框架（FRTB）對齊</b>，並考慮由市場風險因子驅動的 exposure 變化。</li>
+<li>三種計算方法：<b>Simple method</b>（=100% CCR 資本，小衍生品賬簿：HK ≤ HKD 1tn 名義、內地 ≤ RMB 800bn；不認可對沖）；<b>BA-CVA</b>（reduced 版不認可對沖；full 版 = 25% reduced + 75% hedged，認可對手利差對沖）；<b>SA-CVA</b>（需監管批准，基於 delta/vega 敏感度，必須能建模 exposure、定期算 CVA 敏感度、有 CVA desk）。</li>
+<li>只有真正降低 CVA 風險的對沖才算（主要是 single-name CDS）；SA-CVA 才認可利率/FX 等 exposure 對沖；合格對沖排除在市場風險資本外。Output floor：用 SA-CVA 的銀行也要算 BA-CVA。</li>
+<li>落地：內地 NFRA 2024.1.1；香港 2025.1.1（SPM MR-2，V.2 2026.1.1 生效）；EU CRR3 2025；UK 2027.1.1；US 待定。</li>
+</ul>
+
+<h3>6. CVA 管理與 XVA <span class="h3en">Managing CVA and XVA</span></h3>
+<ul>
+<li>CVA 指標（內部管理）：CVA P/L、CVA VaR（傳統只用信用利差一個因子）、CVA Stressed VaR；沒有流動的 CDS 就算不出 CVA VaR（如零售業務）。監管 CVA 資本已是公式/敏感度法，不是 VaR。</li>
+<li>CVA desk（通常在 front office）：pre-deal 定價（固定表格 / 單筆計算 / incremental CVA 考慮組合效應），作為"集中保險機構"，對沖 <b>exposure risk</b>（IRS、FX swaps/forwards）和 <b>credit spread risk</b>（CDS，沒有單名 CDS 用 index CDS → basis risk）。Jump to default 和價格跳空無法完全對沖。</li>
+<li><b class="en">Wrong-way risk</b>：對手違約概率與敞口正相關（如以對手自己股票為標的的 put）。</li>
+<li>銀行在 CVA 上的定位：只做 reserving（合規）/ 納入定價（競爭）/ 對沖（降敞口，甚至作為 profit center）。</li>
+<li><b>XVA</b>：CVA（對手違約）、DVA（自己違約，會計認可、監管排除）、<b>FVA</b>（融資成本；JPMorgan 2013Q4 引入 FVA 一次性虧 $1.5bn）、MVA（為 initial margin 融資的成本）、KVA（資本成本）、ColVA（抵押品選擇權價值）。</li>
+<li>技術：100,000 筆交易 × 100 個日期 × 5,000 情景 = 500 億次估值 → AAD、GPU/雲、機器學習。</li>
+</ul>
+
+<h3>本章術語 <span class="h3en">Key terms</span></h3>
+<table class="terms stack"><thead><tr><th>English</th><th>中文意思</th></tr></thead><tbody>
+<tr><td>Counterparty Credit Risk (CCR)</td><td>交易對手信用風險：OTC 衍生品/SFT 對手在到期前違約</td></tr>
+<tr><td>Securities Financing Transaction (SFT)</td><td>證券融資交易，如 repo、證券借貸</td></tr>
+<tr><td>Credit Valuation Adjustment (CVA)</td><td>信用估值調整：CCR 的市場價格</td></tr>
+<tr><td>Debit Valuation Adjustment (DVA)</td><td>債務估值調整：自身違約風險帶來的價值調整</td></tr>
+<tr><td>FVA / MVA / KVA / ColVA</td><td>融資 / 初始保證金融資 / 資本 / 抵押品期權 估值調整</td></tr>
+<tr><td>Expected Exposure (EE)</td><td>預期敞口：模擬未來正敞口的平均</td></tr>
+<tr><td>Potential Future Exposure (PFE)</td><td>潛在未來敞口：給定置信度下的高位敞口</td></tr>
+<tr><td>Netting agreement</td><td>淨額結算協議（需法律有效）</td></tr>
+<tr><td>Collateral / Haircut</td><td>抵押品 / 折扣率</td></tr>
+<tr><td>Variation margin / Initial margin</td><td>變動保證金（當日欠款）/ 初始保證金（違約後平倉期緩衝）</td></tr>
+<tr><td>Margin call</td><td>追加保證金通知</td></tr>
+<tr><td>Wrong-way risk</td><td>錯向風險：違約概率與敞口同向上升</td></tr>
+<tr><td>BA-CVA / SA-CVA</td><td>CVA 基本法 / 標準法</td></tr>
+<tr><td>CVA desk</td><td>負責 CVA 定價與對沖的集中交易台</td></tr>
+<tr><td>Jump to default</td><td>突然違約風險，無法完全對沖</td></tr>
+<tr><td>Basis risk</td><td>基差風險：對沖工具與被對沖對象走勢不完全一致</td></tr>
+</tbody></table>
+
+<h3>本章考題 <span class="h3en">Exam questions</span></h3>
+<details class="q" id="q11" data-ch="W8"><summary><span class="qn">Q11</span><span class="qt">Key features of CCR and CVA</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><p><b>CCR</b> – the risk that the counterparty to a financial contract defaults before the expiration of the contract and does not make all required payments.</p><ul>
+<li>Scope: OTC derivatives and securities financing transactions (repos); cleared/exchange-traded trades create CCR to the CCP or clearing member.</li>
+<li>Value of the transaction depends on market movements → exposure is uncertain and must be simulated (current exposure, EE, PFE).</li>
+<li>Bilateral: the contract can be an asset or a liability depending on its sign.</li>
+<li>Long time horizon (lifetime of the portfolio).</li>
+<li>Depends on exposure-reducing factors: netting, collateral, margin, central clearing.</li>
+<li>Combines credit risk and market risk.</li></ul>
+<p><b>CVA</b> – the difference between the risk-free value of a portfolio and its value taking into account the counterparty's default probability, i.e. the market value (price) of CCR.</p><ul>
+<li>Driven by exposure, PD and LGD: CVA ≈ Exposure × PD × LGD (e.g. $1m × 2% × 60% = $12,000).</li>
+<li>Part of fair value under IFRS 13 and one of the XVAs (with DVA, FVA, MVA, KVA).</li>
+<li>Volatile: changes with credit spreads and market factors → P&amp;L volatility even without default; managed by a CVA desk (pricing and hedging).</li></ul></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>CCR (Counterparty Credit Risk):</strong> The risk that a
+counterparty defaults before honoring obligations on OTC derivatives or
+SFTs. It is bilateral (can be asset or liability), depends on market
+movements, and has a long time horizon.</p></li>
+<li><p><strong>CVA (Credit Valuation Adjustment):</strong> The
+difference between the risk-free value of a portfolio and its actual
+value considering counterparty default probability. It represents the
+market value of CCR.</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="11">已掌握</label></div></details>
+
+<details class="q" id="q12" data-ch="W8"><summary><span class="qn">Q12</span><span class="qt">Rationale of the approach for CVA in Basel IV</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Lesson of the crisis:</b> about two-thirds of CCR losses in 2007–09 came from CVA (mark-to-market losses due to widening credit spreads and rating migration), not from actual defaults. Basel II only capitalised default risk, so a capital charge for CVA risk was introduced in Basel III and revised in Basel IV (MAR50, 2017/2020, applicable from 2023).</li>
+<li><b>What it captures:</b> CVA risk = risk of losses from changes in CVA due to changes in counterparty credit spreads <i>and</i> in the market risk factors that drive exposures (exposure variability).</li>
+<li><b>Alignment with FRTB:</b> the revised framework is designed consistently with the new market risk framework (sensitivity-based SA-CVA), since CVA is a fair-value, market-risk-like quantity.</li>
+<li><b>Simplicity and comparability:</b> internal model approaches removed; three options – simple method (100% of CCR charge for small books, e.g. ≤ HKD 1tn notional), BA-CVA (reduced/full) and SA-CVA (supervisory approval, CVA desk, regular sensitivities).</li>
+<li><b>Recognise genuine risk management:</b> only eligible hedges that mitigate CVA risk (e.g. single-name CDS) reduce capital; output floor limits the benefit of more advanced approaches.</li>
+<li>Ultimately: build an extra capital cushion to absorb CVA losses and strengthen resilience against systemic risk from OTC derivatives.</li></ul></div>
+<h4>中文理解</h4><p class="zh">核心邏輯：危機裏虧錢的主要原因是 CVA 波動（利差變寬）而不是違約 → 要為這種"沒違約也會虧"的風險持有資本；新框架與 FRTB 對齊、更標準化、只認真正的對沖。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Capture Spread Volatility:</strong> Designed to capture
+losses due to credit spread volatility and rating migration, not just
+default.</p></li>
+<li><p><strong>Post-Crisis Lessons:</strong> The 2008 crisis showed that
+banks suffered losses from CVA even without actual defaults (due to
+widening credit spreads).</p></li>
+<li><p><strong>Capital Adequacy:</strong> Requires banks to hold
+additional capital to absorb these unexpected losses related to
+counterparty creditworthiness changes.</p></li>
+<li><p><strong>Harmonization:</strong> Aligns CVA regulation with the
+new Market Risk framework (FRTB).</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="12">已掌握</label></div></details>
+
+<details class="q" id="q13" data-ch="W8"><summary><span class="qn">Q13</span><span class="qt">Netting, collateral and margin</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Netting:</b> a netting agreement means that if the counterparty defaults, all contracts with it are combined into one net amount, offsetting positive and negative values. E.g. +40, −25, +10 → exposure 25 instead of 50. Only works if legally enforceable in the relevant jurisdiction (legal opinions; ISDA master agreements).</li>
+<li><b>Collateral:</b> liquid assets (cash, high-quality bonds) handed over by the counterparty to guarantee its obligations; the bank keeps it on default. Adjusted daily via margin calls; non-cash collateral counted after a <b>haircut</b> (e.g. government bonds 2%, shares 15%).</li>
+<li><b>Margin</b> (collateral exchanged between parties):<br>– <b>Variation margin</b> covers the current mark-to-market amount owed; recalculated and exchanged daily.<br>– <b>Initial margin</b> is an extra cushion posted at inception to cover potential future exposure during the close-out period after a default.</li>
+<li>Post-crisis BCBS-IOSCO rules require IM and VM for non-centrally cleared derivatives. A missed margin call is a default signal (Archegos 2021) and margin also creates liquidity risk.</li></ul></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Netting:</strong> Combining multiple contracts with one
+counterparty into a single net exposure amount, reducing credit
+exposure. Legal validity is crucial.</p></li>
+<li><p><strong>Collateral:</strong> Assets (cash, bonds) handed over by
+the counterparty to guarantee operations. Reduces exposure if default
+occurs.</p></li>
+<li><p><strong>Margin:</strong></p>
+<ul>
+<li><p><strong>Variation Margin:</strong> Covers the current amount owed
+(daily adjustment).</p></li>
+<li><p><strong>Initial Margin:</strong> An extra cushion to cover
+potential future exposure during the period between default and
+close-out.</p></li>
+</ul></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="13">已掌握</label></div></details>
+</section>
+
+<!-- ======================= W9 ======================= -->
+<section class="pane band" id="p-w9">
+<h2>W9 · Liquidity and Interest Rate Risks</h2>
+<p class="ensum"><b>In English · </b>Liquidity and interest rate risk are structural banking-book risks managed by ALM. Funding vs market liquidity risk, the 2008 lessons, Basel liquidity principles, LCR and NSFR, the liquidity organisation and contingency funding plans, the 2023 runs at SVB and Credit Suisse, and IRRBB measured through NII and EVE.</p>
+<p class="lead">兩者都是 <b>Banking Book 的 structural risks</b>，由 ALM 部門（通常在 Finance 下）管理。這一講有 4 道題。</p>
+<div class="qlink"><a class="chip" href="#q14">Q14 Market vs Funding liquidity</a><a class="chip" href="#q15">Q15 LCR &amp; NSFR</a><a class="chip" href="#q16">Q16 危機流動性根源</a><a class="chip" href="#q17">Q17 流動性組織</a></div>
+
+<h3>1. Liquidity risk 定義與因素 <span class="h3en">Liquidity risk: definition and drivers</span></h3>
+<ul>
+<li>定義：機構因<b>無法（或被認為無法）履行義務</b>而財務狀況或安全穩健受到不利影響的風險。包括：funding mismatches、contingent liquidity events、市場獲取資金的約束。</li>
+<li><b>Funding liquidity risk</b>：存款被取走、貸款人不續借 → 付不出今天的錢。<b>Market liquidity risk</b>：有資產但不能快速以合理價格賣出（fire sale）。兩者相互強化（liquidity spiral）。</li>
+<li>例：需要 10 現金，持有 100 債券；平靜時賣 10 即可；恐慌時 100 只賣 92，要賣約 10.9。</li>
+<li>風險因素：外部評級下調、期限錯配（短借長貸）、過度依賴少數資金來源、依賴 wholesale funding、離岸發債/證券化、流動資產同時用作日間支付抵押、對 SPV 的 contingent liquidity lines。</li>
+</ul>
+
+<h3>2. 2008 危機的流動性教訓（Q16） <span class="h3en">Lessons from the 2008 crisis</span></h3>
+<div class="scroll"><table class="stack"><thead><tr><th>領域</th><th>問題</th></tr></thead><tbody>
+<tr><td>Governance &amp; risk tolerance</td><td>Board 和高管不把流動性當核心風險；risk appetite 沒定義或沒與業務計劃一致；CRO 和風險委員會角色有限</td></tr>
+<tr><td>Stress testing &amp; scenarios</td><td>未與信用/市場風險壓力測試整合；系統性情景期限太短（3 個月）；情景籠統，未基於自身脆弱性</td></tr>
+<tr><td>Management</td><td>流動性未納入產品開發；基於存量而非期限錯配管理；<b>silo-based</b>，忽視 contagion risk</td></tr>
+<tr><td>Measurement</td><td>依賴靜態會計比率（loan-to-deposit、cash capital）；缺少行業標準 KRI（像 VaR 那樣）；現金流預測不動態</td></tr>
+<tr><td>Data &amp; systems</td><td>看不到所有資產、負債、或有項目的現金流；沒有統一的現金和抵押品數據倉庫；系統不能做業務單元級分析</td></tr>
+<tr><td>Pricing (FTP)</td><td>FTP 利率籠統，不區分資產的流動性特徵；不包含市場和或有流動性風險；業務單元不理解</td></tr>
+</tbody></table></div>
+<p>2023 年同樣的弱點重現，只是速度更快。</p>
+
+<h3>3. 監管 <span class="h3en">Regulation: Principles, LCR, NSFR</span></h3>
+<ul>
+<li>BCBS <b>Principles for Sound Liquidity Risk Management (2008)</b>：17 條定性原則，5 個維度：① 基本原則 ② Governance ③ Measurement &amp; management（多期限現金流預測、跨法人/業務/幣種監控、資金來源分散、日間流動性、抵押品管理、定期壓力測試、正式 CFP、持有未抵押 HQLA 緩衝）④ Public disclosure ⑤ Role of supervisors。BCBS 2026 正在審視更新。</li>
+<li>Basel III 首次設立兩個強制量化比率（互補期限，確保 12 個月內財務穩健）+ 一系列 monitoring tools。</li>
+</ul>
+<div class="panel"><b>LCR = HQLA / 未來 30 天淨現金流出 ≥ 100%</b>（短期韌性：30 天壓力下能否撐住）<br>HQLA：<b>Level 1</b>（現金、央行存款、頂級國債）100%；<b>Level 2A</b>（部分 covered bonds、高評級公司債）85%；<b>Level 2B</b>（較低質量債券、部分股票）75% 或 50%。Level 2 合計 ≤ 40%，2B ≤ 15%。<br>Run-off rates：stable retail 5%、less stable retail 10%、非金融企業存款 40%、金融機構存款 100%；inflows 只計 50%（假設銀行繼續放貸），且最多抵消 75% 流出。<br>課件例子：HQLA = 60 + 20×85% = 77；outflows 70、inflows 10 → net 60 → <b>LCR = 128%</b>。2025 底大型銀行平均 136.6%。</div>
+<div class="panel"><b>NSFR = Available Stable Funding / Required Stable Funding ≥ 100%</b>（1 年期結構性穩定融資）<br>ASF 因子：資本 100%、stable retail 95%、less stable retail 90%、企業存款（&lt;1年）50%；RSF 因子：現金 0%、Level 1 國債 5%、按揭 65%、其他 1 年以上貸款 85%、其他資產 100%。<br>例子：ASF 81 / RSF 61 = <b>133%</b>。NSFR 曾被業界強烈批評。2025 底平均 123.3%。</div>
+<p><b>香港</b>：Category 1 銀行 LCR ≥ 100% 且 NSFR ≥ 100%；Category 2 用 <b>LMR ≥ 25%</b>（流動資產 / 1 個月內到期負債）；Category 2A 再加 <b>CFR ≥ 75%</b>（簡化 NSFR）。<b>內地</b>：資產 ≥ RMB 2,000 億用 LCR、NSFR；以下用優質流動性資產充足率；所有銀行流動性匹配率 ≥ 100%、流動性比例 ≥ 25%。</p>
+
+<h3>4. ALM Operating Model（Q17） <span class="h3en">ALM operating model and organization</span></h3>
+<ul>
+<li>Risk appetite 要定義：資產負債構成、批發市場準入、資金來源分散與穩定、集團內流動性。EBA 建議流動性管理不作為 profit centre。資本強降低流動性壓力概率，但有償付能力的銀行仍可能出流動性問題。</li>
+<li>ALM 定位：<b>Cost centre</b>（識別即對沖，消除所有風險）/ <b>Value-added service centre</b>（在限額內管理現有風險，不主動開倉，大型 ALM 多為此類）/ <b>Profit centre</b>（主動開與業務無關的頭寸，少見）。</li>
+<li>Centralised vs decentralised：監管鼓勵集中管理的效率，但子行董事仍有責任；明確母子公司在幣種、轄區、集團內交易、成本、傳染風險上的關係。</li>
+<li><b>Board</b>：批准 LRM framework；設定並至少每年審視 liquidity risk appetite；審視整體流動性風險狀況和頭寸；跟進審計發現。<b>Senior management</b>：監控內部限額遵守；制定資金策略；全行監控；認可政策和方法；審閱並解決超限。</li>
+<li><b>三道防線</b>：1st Treasury / business units（日常管理：以可接受成本籌資、執行流動性計劃、上報業務重大變化）；2nd Risk（制定政策、方法、流程，獨立分析，監控敞口與限額）；3rd Audit（獨立評估框架質量和有效性）。</li>
+<li>流程：Pricing（新產品審批包含流動性成本 / <b>Liquidity Transfer Pricing</b>）、Stress testing（含 CFP 激活）、Monitoring、Information quality、Metrics、Short-term liquidity（日間、一周預測、抵押品管理）。</li>
+<li>Liquidity buffer：Level 1 + 有限 Level 2 資產，規模要覆蓋 CFP 用盡後的短期壓力缺口；經濟好時增加、壞時下降。</li>
+<li>Top management 指標：<b>Loan-to-deposit ratio</b>（&gt;100% 說明依賴批發融資；EU 2026.3 約 104.8%）、<b>Deposit concentration</b>（前 10 大非銀行存戶 / 總存款，越高越不穩定）、LCR、NSFR → 加權得 Liquidity Risk Indicator。</li>
+</ul>
+
+<h3>5. Contingency Funding Plan (CFP) <span class="h3en">Contingency funding plan and the 2023 runs</span></h3>
+<p>目的：常規資金來源失效時的替代資金來源。內容：<b>Triggers、Roles &amp; responsibilities、Classification、Options、Priorities、Transition（回到 BAU）、Post-crisis review</b>。</p>
+<p><b>Early warning indicators</b>（HKMA SPM LM-2）：內部——資產快速增長（尤其由不穩定負債支持）、集中度上升、幣種錯配擴大、融資成本上升、負期限缺口擴大、負債平均期限縮短、頻繁接近或突破限額、某業務損失上升、盈利和資產質量惡化；市場——負面新聞、評級下調、股價下跌、CDS/債券利差擴大、對手要求更多抵押品或拒絕提供長期無擔保融資、代理行額度減少、零售存款流出、CD 提前贖回、難以獲得長期資金。</p>
+<div class="panel"><b>2023 快速擠兌</b><br><b>SVB</b>：持有 $91bn 按成本計的債券，市值低約 $15bn（利率上升）；宣布虧本賣債並融資 $2.25bn → 3.9 一天流出約 $42bn（存款的 1/4），次日又要求 $100bn → 被關閉。94% 存款超過 $250k 保險上限；手機銀行 + 社交媒體加速。利率風險變成了流動性問題。<br><b>Credit Suisse</b>：LCR 約 150%、資本率 14.1%，所有指標達標，但信任已失（多年醜聞）；3.15 一天流出 CHF 13.2bn；SNB 借出 CHF 38bn + 10bn；3.19 被 UBS 收購。教訓：流出遠快於 LCR 的 30 天假設；部分流動資產被日間支付佔用；要提前準備央行抵押品並測試。</div>
+
+<h3>6. Interest Rate Risk in the Banking Book (IRRBB) <span class="h3en">Interest rate risk in the banking book</span></h3>
+<ul>
+<li>定義：利率隨時間變動導致銀行財務狀況惡化的風險。分 traded（交易賬簿）和 non-traded（資產負債表）。</li>
+<li>來源：<b>Repricing risk</b>（資產負債到期/重定價期限不同，平行移動）、<b>Yield curve risk</b>（曲線扭轉）、<b>Basis risk</b>（相同期限但參考不同基準利率）、<b>Optionality</b>（提前還款、提前支取、無合同期限的存款）。</li>
+<li>兩個視角：<b>NII</b>（未來 12 個月淨利息收入，短期盈利）和 <b>EVE</b>（資產現值 − 負債現值，長期價值）。課件例子：資產 100（5% 固定 10 年貸款）、存款 90（每月重定價 2%）、權益 10。利率 +2%：NII 3.2 → 1.4（−56%）；資產按 duration 5 跌約 10% → EVE 10 → 約 0（遠超 15% Tier 1 outlier 線）。</li>
+<li>BCBS 2016 IRRBB 標準：<b>6 個標準衝擊情景</b>（parallel up/down、steepener、flattener、short rates up/down；2026.1.1 起按幣種、99.9 分位校準，如 HKD parallel 225bp）；EVE 看全部 6 個，NII 看兩個 parallel；<b>outlier test：最差 ΔEVE &gt; 15% Tier 1</b>（之前是 20% total capital）；更多披露（Table A 定性、Table B ΔEVE/ΔNII）；資本在 ICAAP（Pillar 2）中考慮。9 條原則：scope（也監控 CSRBB）、governance、risk appetite、measures（EVE 和 NII）、models（行為假設、獨立驗證）、process、reporting、disclosure、capital。香港 SPM IR-1 V.3（2026.1.1）。</li>
+<li>技術：<b>Earnings</b> 視角——gap analysis（dollar/maturity gap）、simulation；<b>Economic value</b> 視角——duration gap、simulation（static：當前頭寸；dynamic：利率路徑和資產負債表變化）。</li>
+<li><b>Gap = rate-sensitive assets − rate-sensitive liabilities</b>。負缺口 = liability sensitive，加息 NII 下降；正缺口相反。例：1 年內資產 30、負債 70 → gap −40，利率 +1% → ΔNII = −0.4。</li>
+<li><b>Earnings at Risk (EaR)</b>：利率不利變動時 NII 的可能下降（如 ±100bp 佔上年 NII %）；<b>EVE</b> 指標：利率變動 100bp 對經濟價值的影響佔 Tier 1 %。</li>
+</ul>
+
+<h3>本章術語 <span class="h3en">Key terms</span></h3>
+<table class="terms stack"><thead><tr><th>English</th><th>中文意思</th></tr></thead><tbody>
+<tr><td>ALM (Asset-Liability Management)</td><td>資產負債管理，管流動性和利率風險</td></tr>
+<tr><td>Funding liquidity risk</td><td>融資流動性風險：籌不到錢支付義務</td></tr>
+<tr><td>Market liquidity risk</td><td>市場流動性風險：資產不能按合理價格快速變現</td></tr>
+<tr><td>Fire sale</td><td>甩賣，折價出售資產</td></tr>
+<tr><td>Wholesale funding</td><td>批發融資：同業、貨幣市場、發債等</td></tr>
+<tr><td>Liquidity Coverage Ratio (LCR)</td><td>流動性覆蓋率 = HQLA / 30 天淨流出</td></tr>
+<tr><td>High-Quality Liquid Assets (HQLA)</td><td>優質流動性資產，Level 1 / 2A / 2B</td></tr>
+<tr><td>Run-off rate</td><td>流失率：某類資金 30 天內假設流出的比例</td></tr>
+<tr><td>Net Stable Funding Ratio (NSFR)</td><td>淨穩定資金比例 = ASF / RSF</td></tr>
+<tr><td>ASF / RSF</td><td>可用穩定資金 / 所需穩定資金</td></tr>
+<tr><td>LMR / CFR</td><td>香港小銀行用的流動性維持比率 / 核心資金比率</td></tr>
+<tr><td>Loan-to-deposit ratio (LTD)</td><td>存貸比</td></tr>
+<tr><td>Deposit concentration ratio</td><td>存款集中度：前 10 大存戶佔比</td></tr>
+<tr><td>Funds Transfer Pricing (FTP)</td><td>內部資金轉移定價，把流動性成本分配給業務</td></tr>
+<tr><td>Liquidity buffer</td><td>流動性緩衝</td></tr>
+<tr><td>Encumbered / unencumbered assets</td><td>已抵押 / 未抵押資產</td></tr>
+<tr><td>Contingency Funding Plan (CFP)</td><td>應急融資計劃</td></tr>
+<tr><td>Early Warning Indicators (EWI)</td><td>預警指標</td></tr>
+<tr><td>Intraday liquidity</td><td>日間流動性</td></tr>
+<tr><td>IRRBB</td><td>銀行賬簿利率風險</td></tr>
+<tr><td>Repricing / Yield curve / Basis risk / Optionality</td><td>重定價 / 收益率曲線 / 基差 / 期權性風險</td></tr>
+<tr><td>Net Interest Income (NII)</td><td>淨利息收入（盈利視角）</td></tr>
+<tr><td>Economic Value of Equity (EVE)</td><td>股權經濟價值（價值視角）</td></tr>
+<tr><td>Gap analysis / Duration gap</td><td>缺口分析 / 久期缺口</td></tr>
+<tr><td>Earnings at Risk (EaR)</td><td>盈利風險：利率不利變動下 NII 的損失</td></tr>
+<tr><td>Outlier test</td><td>異常值測試：ΔEVE &gt; 15% Tier 1</td></tr>
+<tr><td>Steepener / Flattener</td><td>曲線變陡 / 變平衝擊</td></tr>
+</tbody></table>
+
+<h3>本章考題 <span class="h3en">Exam questions</span></h3>
+<details class="q" id="q14" data-ch="W9"><summary><span class="qn">Q14</span><span class="qt">Market liquidity risk versus funding liquidity risk</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Funding liquidity risk:</b> the risk that the institution cannot meet its payment obligations when due because it cannot raise cash — depositors withdraw, lenders refuse to roll over funding, collateral calls arrive (liability side).</li>
+<li><b>Market liquidity risk:</b> the risk that the institution cannot sell or unwind assets quickly without accepting a significantly lower price (fire-sale discount) due to insufficient market depth or disruption (asset side).</li>
+<li><b>Interaction (liquidity spiral):</b> a bank that cannot fund itself must sell assets; fire sales lower prices, reduce collateral values and confidence, making funding even harder.</li></ul>
+<p><i>Example:</i> a bank needs 10 in cash; in a calm market it sells 10 of bonds, but in a panic buyers pay 92 per 100, so it must sell ~10.9. SVB 2023: deposit flight (funding) forced sales of bonds that had lost value (market).</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Funding Liquidity Risk:</strong> The risk that the
+institution cannot meet its payment obligations because it cannot raise
+cash (e.g., depositors withdraw funds, lenders refuse to renew
+loans).</p></li>
+<li><p><strong>Market Liquidity Risk:</strong> The risk that the
+institution cannot sell assets quickly without accepting a significantly
+lower price (fire sale discount).</p></li>
+</ul>
+<p>Example: Depositors withdraw HKD 1bn (funding risk). To pay them you
+must sell HKD 1bn of bonds worth HKD 1.09bn at fire-sale prices (market
+risk). The two feed each other.</p>
+<p><strong><br />
+</strong></p></div></details><label class="okc"><input type="checkbox" data-q="14">已掌握</label></div></details>
+
+<details class="q" id="q15" data-ch="W9"><summary><span class="qn">Q15</span><span class="qt">Liquidity Coverage Ratio and Net Stable Funding Ratio</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>LCR = Stock of HQLA / Total net cash outflows over the next 30 calendar days ≥ 100%.</b> Short-term resilience: the bank must hold enough unencumbered high-quality liquid assets to survive a 30-day stress. HQLA: Level 1 (cash, central bank reserves, top sovereigns, 100%), Level 2A (85%), Level 2B (50–75%), Level 2 ≤ 40%, 2B ≤ 15%. Outflows use regulatory run-off rates (stable retail 5%, corporate 40%, financial 100%); inflows capped at 75% of outflows.</li>
+<li><b>NSFR = Available Stable Funding / Required Stable Funding ≥ 100%</b> over a one-year horizon. Structural: long-term/illiquid assets should be funded with stable sources (capital, retail deposits), reducing maturity mismatch and reliance on short-term wholesale funding. ASF factors reward stable funding; RSF factors increase with asset illiquidity.</li>
+<li>Complementary horizons (30 days vs 1 year); introduced by Basel III after the 2008 crisis (LCR phased in from 2015, NSFR from 2018).</li></ul>
+<p><i>Example:</i> HQLA 77, net outflows 60 → LCR 128%; ASF 81, RSF 61 → NSFR 133%.</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>LCR (Liquidity Coverage Ratio):</strong> High-Quality
+Liquid Assets (HQLA) / Net Cash Outflows over 30 days. Minimum 100%.
+Focuses on short-term resilience.</p></li>
+<li><p><strong>NSFR (Net Stable Funding Ratio):</strong> Available
+Stable Funding (ASF) / Required Stable Funding (RSF). Minimum 100%.
+Focuses on long-term structural funding stability (1-year
+horizon).</p></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="15">已掌握</label></div></details>
+
+<details class="q" id="q16" data-ch="W9"><summary><span class="qn">Q16</span><span class="qt">Root causes of liquidity problems in financial institutions during the financial crisis</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ol>
+<li><b>Governance &amp; risk tolerance:</b> lack of Board/senior management focus on liquidity as a core risk; liquidity risk appetite undefined or not aligned with business plans; limited role of the CRO.</li>
+<li><b>Stress testing &amp; scenarios:</b> not integrated with credit and market stress tests; too short horizons (3 months); generic scenarios not based on the institution's own vulnerabilities.</li>
+<li><b>Management:</b> liquidity not embedded in product development; managed on stock rather than maturity-mismatch basis; silo-based management ignoring contagion; over-reliance on short-term wholesale funding to finance long-term assets.</li>
+<li><b>Measurement:</b> reliance on static accounting ratios (loan-to-deposit, cash capital); no industry-standard KRI; non-dynamic cash-flow projections.</li>
+<li><b>Data &amp; systems:</b> no visibility of cash flows across all assets, liabilities, contingent items, entities and currencies; no single repository for cash and collateral.</li>
+<li><b>Pricing:</b> generic funds-transfer-pricing rates not reflecting the liquidity profile or contingent liquidity risk.</li></ol>
+<p><i>Example:</i> banks funded long-term assets with 3-month interbank money; when the interbank market froze in 2008 they had neither cash nor buyers (Northern Rock). 2023 (SVB, Credit Suisse) showed the same weaknesses, only faster.</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><p class="refnote">⚠ 漏了兩類：課件分 6 類，這份只寫了 5 類，缺少 Stress testing &amp; scenario analysis 和 Pricing (FTP)。以上面的答案為準。</p><div class="refbody"><ul>
+<li><p><strong>Governance:</strong> Lack of Board/Senior Management
+focus on liquidity risk; undefined risk appetite.</p></li>
+<li><p><strong>Measurement:</strong> Reliance on static ratios
+(Loan-to-Deposit); lack of dynamic cash flow projections; inadequate
+stress testing.</p></li>
+<li><p><strong>Data &amp; Systems:</strong> Lack of visibility across
+all entities/currencies; no single data repository.</p></li>
+<li><p><strong>Funding Strategy:</strong> Over-reliance on
+wholesale/short-term funding; maturity mismatches.</p></li>
+<li><p><strong>Contagion:</strong> Silo-based management ignoring
+contagion risk.</p></li>
+</ul>
+<p>Example: Many banks measured liquidity with a simple loan-to-deposit
+ratio and funded long-term assets with 3-month interbank money. When the
+interbank market froze in 2008, they had no cash and no buyers for their
+assets.</p></div></details><label class="okc"><input type="checkbox" data-q="16">已掌握</label></div></details>
+
+<details class="q" id="q17" data-ch="W9"><summary><span class="qn">Q17</span><span class="qt">Organization for Liquidity Risk</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Board of Directors:</b> approves the liquidity risk management framework; sets and reviews (at least annually) the liquidity risk appetite; reviews the aggregate liquidity profile and audit findings.</li>
+<li><b>Senior management / ALCO:</b> manages liquidity risk effectively — monitors compliance with internal limits, formulates funding strategy, endorses policies and methodologies, reviews and resolves limit breaches.</li>
+<li><b>Three lines of defence:</b> 1st line – Treasury / business units (day-to-day management, raising funds at acceptable cost, executing liquidity plans); 2nd line – Risk (policies, methodologies, independent analysis, monitoring exposures against limits); 3rd line – Internal Audit (independent assurance of the framework).</li>
+<li><b>ALM function</b> (often within Finance) manages liquidity and interest rate risk of the banking book; usually <b>centralised</b> for efficiency, while each subsidiary's directors keep responsibility; positioned as a cost centre or value-added service centre rather than a profit centre.</li>
+<li>Supported by processes: liquidity transfer pricing, stress testing, contingency funding plan, metrics and limits (LCR, NSFR, LTD, deposit concentration), information quality.</li></ul>
+<p><i>Example:</i> Treasury arranges daily funding; Risk checks LCR stays above 100% and escalates breaches to ALCO; Internal Audit later reviews whether the process works.</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><p class="refnote">⚠ 課件把 Treasury / business units 放第一道防線，Risk 是第二道防線；ALM（多在 Finance 下）負責管理。以上面的答案為準。</p><div class="refbody"><ul>
+<li><p><strong>Three Lines of Defense:</strong></p>
+<ul>
+<li><p><strong>1st Line (Business/Treasury):</strong> Day-to-day risk
+management, executing plans.</p></li>
+<li><p><strong>2nd Line (ALM/Risk):</strong> Oversight, policies,
+methodologies, limit monitoring, independent analysis.</p></li>
+<li><p><strong>3rd Line (Audit):</strong> Independent
+assurance.</p></li>
+</ul></li>
+<li><p><strong>Roles:</strong> Board sets appetite/policies; Senior
+Management manages effectively; ALM function coordinates centralized
+liquidity management.</p></li>
+</ul>
+<p>Example: Treasury arranges daily funding. ALM checks the LCR stays
+above 100% and escalates breaches to the Asset &amp; Liability
+Committee. Internal Audit later reviews whether ALM’s process actually
+worked.</p>
+<p><strong><br />
+</strong></p></div></details><label class="okc"><input type="checkbox" data-q="17">已掌握</label></div></details>
+</section>
+
+<!-- ======================= W10 ======================= -->
+<section class="pane band" id="p-w10">
+<h2>W10 · Non-Financial Risks, Capital Adequacy, ICAAP &amp; GRI</h2>
+<p class="ensum"><b>In English · </b>Operational risk is loss from failed processes, people, systems or external events, managed with self-assessment, KRIs and loss data, and classified in seven Basel event types. Basel III capital focuses on CET1 (4.5%), Tier 1 (6%) and total capital (8%) plus buffers. ICAAP links risk appetite, economic capital and risk-adjusted return.</p>
+<p class="lead">操作風險（含戰略、聲譽）→ Basel III 資本充足 → ICAAP、經濟資本與 GRI 收尾。</p>
+<div class="qlink"><a class="chip" href="#q27">Q27 2026 頭號非金融風險</a><a class="chip" href="#q28">Q28 CAR vs CET1</a><a class="chip" href="#q29">Q29 7 類操作風險</a></div>
+
+<h3>1. Operational risk <span class="h3en">Operational, strategic and reputational risk</span></h3>
+<ul>
+<li>平遙票號故事（日升昌 1823）：運銀子的風險（盜匪、點錯、員工偷）就是操作風險；匯票"移動承諾而非銀子"降低了盜竊風險，又帶來偽造、重複支付、假身份、員工串通等新風險。五個教訓：操作風險早於其名字存在；控制針對具體漏洞；創新消除一些風險也創造新風險；信任需要人、流程、系統、記錄；網絡強度取決於最弱節點。</li>
+<li><b>Basel 定義</b>：<b>"The risk of loss resulting from inadequate or failed internal processes, people and systems, or from external events."</b> 四個根源：Processes、People、Systems、External events。</li>
+<li>例：People——違反內部規定、職責不清、職責分離不足；Processes——程序不當、法律文件差、數據錄入錯誤；Systems——硬件不足；External——搶劫、自然災害、監管變化。Kerviel（2008，$7bn）、Madoff（2009，$50bn）。</li>
+<li>複雜性上升（技術、產品、規模）→ 越來越重要。</li>
+<li>Risk 部門角色：A. 提出全行統一方法論並培訓 B. 匯總資訊並向 Board/ExCo/外部報告 C. 協調和控制緩釋措施。管理是<b>去中心化</b>的：每個業務/支持單元有 Operational Risk Manager，由中央單元協調——風險在各部門產生，部門自己最懂。</li>
+<li>三大工具：① <b>Self assessment (RCSA)</b>：各部門識別並按 severity × frequency 量化主要風險；Inherent risk − Control environment = Residual risk；根據成本收益決定是否接受（必須是有意識的決定）② <b>Key Risk Indicators (KRI)</b>：反映敞口變化趨勢的數字 ③ <b>Operational loss database</b>（內部 + 行業數據庫 ORX）。</li>
+<li>HKMA SPM OR-1 關注：新產品與活動、IT 能力、電子銀行、外包、洗錢、客戶適當性、海外分行、客戶數據隱私、外部文件。</li>
+</ul>
+<div class="panel"><b>Risk.net Top Operational Risks 2026</b>：1. <b>Cyber risk: information security</b>（持續頭號；AI 支持的 deepfake、釣魚、惡意軟件；地緣政治；第三方擴大攻擊面）2. Cyber risk: IT disruption 3. Third party &amp; outsourcing 4. Resilience 5. Artificial intelligence（新上榜）6. Change management 7. Financial crime &amp; fraud 8. Geopolitical 9. Regulatory compliance 10. Execution &amp; process errors。</div>
+<div class="panel"><b>操作風險資本</b>（Basel II 三種方法）：<br>A. <b>Basic Indicator Approach</b>：資本 = <b>15% × 過去 3 年平均 gross income</b>（NII + non-interest income）。<br>B. <b>Standardised Approach</b>：8 條業務線分別乘系數——Corporate finance 18%、Trading &amp; sales 18%、Payment &amp; settlement 18%、Commercial banking 15%、Agency services 15%、Retail banking 12%、Asset management 12%、Retail brokerage 12%。<br>C. <b>Advanced Measurement Approach (AMA)</b>：內部模型，覆蓋 99.9% 置信度的最壞損失。<br><b>Basel III final (2017.12)</b>：單一非模型的 <b>新 Standardised Approach</b> 取代全部三種（目標：可比性和簡單性；缺點：風險敏感性低，可能削弱風控激勵；但監管可通過 Pillar 2 加資本）。</div>
+<p><b>Strategic risk</b>（HKMA SR-1）：因環境變化、不利戰略決策、執行不當或對行業/經濟/技術變化反應遲鈍，對盈利、資本、聲譽造成影響的風險。評估：戰略目標適當性、對環境變化的反應、資源充足性、執行記錄、決策影響。常見失敗：與核心業務不符（零售銀行搞複雜衍生品交易）、沒考慮技術需要、員工經驗、客戶行為變化、新業務評估不足。<br><b>Reputational risk</b>：因關於經營、行為或財務狀況的負面輿論導致業務下降的可能性；基於觀感（可真可假），很難量化，常是其他風險的後果。<b>戰略和聲譽風險都不需要持有監管資本</b>。</p>
+
+<h3>2. Capital adequacy under Basel III <span class="h3en">Capital adequacy under Basel III</span></h3>
+<ul>
+<li><b>CAR = Qualifying capital / RWA</b>，Basel I 起核心要求不變。Basel I 定義資本分層和粗糙的 RWA（按對手類型）；Basel II 主要改分母（RWA，引入評級）；<b>Basel III 主要改分子（資本質量和分層）</b>。</li>
+<li>Qualifying capital 標準：次級程度、對剩餘資產的索償、是否須償還本金、分配限制、不付是否構成違約、會計處理。</li>
+<li>EL 計入業務成本（用當年收入抵消）；實際損失超過 EL 而當年利潤不足時由資本吸收。危機顯示資本不足且部分資本工具不能真正吸收損失（政府過早介入，Tier 2 持有人沒虧到）→ 強調 <b>CET1</b>。</li>
+<li><b>Going concern capital (Tier 1)</b>：銀行經營中吸收損失；<b>Gone concern capital (Tier 2)</b>：銀行倒閉後吸收損失。損失吸收順序：當年利潤 → 留存收益 → 實收資本 → 優先股 → 各級債務 → 存款人。</li>
+<li><b>CoCos</b>（contingent convertibles）：Tier 1 比率跌破觸發點時由債轉股。</li>
+</ul>
+<div class="scroll"><table class="stack"><thead><tr><th>層級</th><th>組成</th><th>關鍵條件</th></tr></thead><tbody>
+<tr><td><b>CET1</b></td><td>普通股 + 留存收益（最高質量，立即吸收損失）</td><td>14 條標準：清算時最次級、對剩餘資產無限索償、永續、只能從可分配利潤分紅、全額實繳、銀行未直接或間接出資、無擔保</td></tr>
+<tr><td><b>AT1</b></td><td>符合條件的永續工具（如部分優先股、AT1 債）</td><td>永續、無提前贖回激勵、贖回需監管批准、分配可取消且不構成違約、有減記/轉股觸發條款、排在 Tier 2 之後</td></tr>
+<tr><td><b>Tier 2</b></td><td>次級債等</td><td>原始期限 ≥ 5 年、排在一般債權人之後、無提前贖回激勵、利率不與發行人信用掛鈎、有觸發條款；Basel III 取消 upper/lower Tier 2</td></tr>
+<tr><td><b>Deductions</b></td><td>從 CET1 扣除</td><td>商譽和無形資產、遞延稅資產、現金流對沖儲備、EL 缺口（IRB）、證券化增益、自身負債公允價值變動、養老金盈餘、庫存股</td></tr>
+</tbody></table></div>
+<div class="panel"><b>最低比率（Basel III）</b>：CET1 ≥ <b>4.5%</b>（之前 2%）；Tier 1 ≥ <b>6%</b>（之前 4%）；Total CAR ≥ <b>8%</b>（不變）。<br><b>Capital conservation buffer 2.5%</b>（CET1）→ CET1 實際最低 <b>7%</b>，CAR 10.5%；低於 7% 時限制分紅/回購/獎金（<b>MDA</b>：如 CET1 4.5%–5.125% 須保留 100% 利潤，6.375%–7% 保留 40%）。<br><b>Countercyclical buffer 0–2.5%</b>（CET1，由各國監管在信貸過度增長時設置，提前通知，macro-prudential）。<br>兩個緩衝都是為了解決 Basel II 的 <b>pro-cyclicality</b>（順周期：衰退時 RWA 上升、資本比率下降、銀行收緊信貸加劇衰退）。<br>另：<b>Tier 1 leverage ratio = Tier 1 / Total exposure ≥ 3%</b>（非風險加權）。</div>
+
+<h3>3. ICAAP &amp; GRI <span class="h3en">ICAAP, economic capital and GRI</span></h3>
+<ul>
+<li>Risk department mission：① 定義並監控 <b>risk appetite</b>（GRI）② 計算 <b>Economic Capital</b> ③ 計算 <b>Risk-adjusted Return (RaR = Profit / EC)</b> → 既 control 又促 growth：保 solvency、創造價值。</li>
+<li><b>Regulatory capital</b>：按監管規則，基於 <b>3 種風險</b>：Credit、Market、Operational。<b>Economic capital</b>：按內部模型，基於 <b>7 種風險</b>：Credit、Market、Operational、Liquidity、Interest rate、Strategic、Reputational。</li>
+<li>資本水平的兩個驅動因素：<b>Inherent risk 水平 × Risk management system 質量</b>（風險高 + 系統弱 → 資本要求最高）。</li>
+<li>Risk Capacity / Tolerance / Appetite / Profile 與 GRI 刻度（1–10）同 W2。</li>
+</ul>
+
+<h3>本章術語 <span class="h3en">Key terms</span></h3>
+<table class="terms stack"><thead><tr><th>English</th><th>中文意思</th></tr></thead><tbody>
+<tr><td>Operational risk</td><td>操作風險：流程、人員、系統失敗或外部事件導致的損失</td></tr>
+<tr><td>Non-financial risk (NFR)</td><td>非金融風險：操作、IT、網絡、合規、聲譽、ESG 等</td></tr>
+<tr><td>RCSA (Risk &amp; Control Self-Assessment)</td><td>風險與控制自評估</td></tr>
+<tr><td>Inherent / Residual risk</td><td>固有風險 / 剩餘風險（控制後）</td></tr>
+<tr><td>Key Risk Indicator (KRI)</td><td>關鍵風險指標</td></tr>
+<tr><td>ORX</td><td>行業操作風險損失數據庫</td></tr>
+<tr><td>BIA / TSA / AMA</td><td>基本指標法 / 標準法 / 高級計量法</td></tr>
+<tr><td>Gross income</td><td>總收入 = 淨利息收入 + 非利息收入</td></tr>
+<tr><td>Third-party / outsourcing risk</td><td>第三方 / 外包風險</td></tr>
+<tr><td>Operational resilience</td><td>運營韌性：中斷時持續提供關鍵服務</td></tr>
+<tr><td>Strategic risk / Reputational risk</td><td>戰略風險 / 聲譽風險（無監管資本要求）</td></tr>
+<tr><td>Capital Adequacy Ratio (CAR)</td><td>資本充足率 = 總資本 / RWA</td></tr>
+<tr><td>CET1 / AT1 / Tier 2</td><td>核心一級資本 / 其他一級資本 / 二級資本</td></tr>
+<tr><td>Going / Gone concern capital</td><td>持續經營資本 / 破產清算資本</td></tr>
+<tr><td>Contingent Convertible (CoCo)</td><td>或有可轉債：觸發時轉股或減記</td></tr>
+<tr><td>Capital conservation buffer</td><td>資本留存緩衝 2.5%</td></tr>
+<tr><td>Countercyclical capital buffer (CCyB)</td><td>逆周期資本緩衝 0–2.5%</td></tr>
+<tr><td>Maximum Distributable Amount (MDA)</td><td>最大可分配金額限制</td></tr>
+<tr><td>Pro-cyclicality</td><td>順周期性</td></tr>
+<tr><td>Leverage ratio</td><td>槓桿率 = Tier 1 / 總敞口（≥3%）</td></tr>
+<tr><td>ICAAP</td><td>內部資本充足評估程序（Pillar 2）</td></tr>
+<tr><td>Economic Capital (EC)</td><td>經濟資本，覆蓋 7 類風險</td></tr>
+<tr><td>Risk-adjusted Return (RaR / RAROC)</td><td>風險調整回報 = Profit / EC</td></tr>
+<tr><td>Pillar 1 / 2 / 3</td><td>最低資本 / 監管審查 / 市場紀律（披露）</td></tr>
+</tbody></table>
+
+<h3>本章考題 <span class="h3en">Exam questions</span></h3>
+<details class="q" id="q27" data-ch="W10"><summary><span class="qn">Q27</span><span class="qt">According to Risk.net, what is the top non-financial risk in banking in 2026?</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><p><b>Cyber risk – information security</b> remains the top operational (non-financial) risk in Risk.net's Top 10 for 2026.</p><ul>
+<li>A persistent and constantly evolving threat; the shift is less in realised losses than in the sophistication and adaptability of attacks, increasingly supported by AI (deepfakes, targeted phishing, advanced malware).</li>
+<li>Geopolitical tensions bring more organised, well-resourced attackers.</li>
+<li>The attack surface expands through third parties, so critical vulnerabilities sit outside direct control → the challenge is to continuously adapt defences rather than eliminate the risk.</li></ul>
+<p>The rest of the top five: 2. IT disruption, 3. Third-party &amp; outsourcing risk, 4. Resilience risk, 5. Artificial intelligence (new entry).</p></div>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ul>
+<li><p><strong>Cyber Risk: Information Security</strong> is ranked as
+the top operational/non-financial risk.</p></li>
+<li><p><em>Note:</em> The materials highlight that cyber risk is
+persistent, evolving with AI, and involves third-party dependencies. IT
+Disruption is ranked second.</p></li>
+</ul>
+<p><strong><br />
+</strong></p></div></details><label class="okc"><input type="checkbox" data-q="27">已掌握</label></div></details>
+
+<details class="q" id="q28" data-ch="W10"><summary><span class="qn">Q28</span><span class="qt">How does the capitalization ratio differ from the CET1 ratio, and what is the minimum capital requirement in Basel III?</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ul>
+<li><b>Capitalization (capital adequacy) ratio, CAR</b> = Total regulatory capital (CET1 + AT1 + Tier 2) / Risk-weighted assets. It includes both going-concern (Tier 1) and gone-concern (Tier 2) capital.</li>
+<li><b>CET1 ratio</b> = Common Equity Tier 1 / RWA. Only the highest-quality, fully loss-absorbing capital (paid-up common shares + retained earnings, after deductions such as goodwill, intangibles and DTAs). It is a subset of CAR and the main focus of Basel III because other instruments proved not to absorb losses in the crisis.</li>
+<li><b>Basel III minimums:</b> CET1 ≥ 4.5%; Tier 1 ≥ 6%; Total capital ≥ 8%. Plus capital conservation buffer 2.5% (CET1) → effective CET1 7% and total 10.5%; countercyclical buffer 0–2.5% set nationally (plus G-SIB surcharges). Falling into the buffer triggers distribution restrictions (MDA).</li>
+<li>(If "capitalization ratio" is read as the leverage ratio: Tier 1 / total exposure, not risk-weighted, minimum 3%.)</li></ul></div>
+<h4>中文理解</h4><p class="zh">CAR 是"所有合格資本 / RWA"，CET1 比率只算"最硬的資本"。數字串：<b>4.5 – 6 – 8，+2.5 → 7 / 10.5，CCyB 0–2.5</b>。題目裏的 "capitalization ratio" 課件沒單獨定義，所以最後加一句 leverage ratio 作保險。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><p class="refnote">"Capitalization ratio" 課件沒有單獨定義，這份按 CAR 理解；上面的答案另外補了 leverage ratio 作保險。</p><div class="refbody"><ul>
+<li><p><strong>Difference:</strong></p>
+<ul>
+<li><p><strong>Capitalization Ratio (CAR):</strong> The total regulatory
+capital (CET1 + AT1 + Tier 2) divided by Risk-Weighted Assets
+(RWA).</p></li>
+<li><p><strong>CET1 Ratio:</strong> Only Common Equity Tier 1 capital
+(highest quality capital: common stock + retained earnings) divided by
+RWA. It is a subset of the total CAR.</p></li>
+</ul></li>
+<li><p><strong>Minimum Requirements (Basel III):</strong></p>
+<ul>
+<li><p><strong>CET1 Ratio:</strong> Minimum 4.5%.</p></li>
+<li><p><strong>Tier 1 Ratio:</strong> Minimum 6%.</p></li>
+<li><p><strong>Total CAR:</strong> Minimum 8%.</p></li>
+<li><p><em>Plus Buffers:</em> Capital Conservation Buffer (2.5%) makes
+the effective CET1 minimum 7%. Countercyclical Buffer (up to 2.5%) may
+apply.</p></li>
+</ul></li>
+</ul></div></details><label class="okc"><input type="checkbox" data-q="28">已掌握</label></div></details>
+
+<details class="q" id="q29" data-ch="W10"><summary><span class="qn">Q29</span><span class="qt">List the 7 categories of the Basel Operational Risk taxonomy</span><span class="qs"></span></summary><div class="ans">
+<h4>Exam answer</h4><div class="ex"><ol>
+<li><b>Internal fraud</b> – acts by at least one internal party intended to defraud, misappropriate property or circumvent law/policy (e.g. Kerviel's unauthorised trading, ~USD 7bn loss).</li>
+<li><b>External fraud</b> – acts by a third party to defraud or steal (robbery, forgery, hacking; Madoff-type fraud).</li>
+<li><b>Employment practices and workplace safety</b> – acts inconsistent with employment, health or safety laws (discrimination claims, injuries).</li>
+<li><b>Clients, products and business practices</b> – unintentional or negligent failure to meet obligations to clients (fiduciary, suitability) or from product design (mis-selling to elderly clients).</li>
+<li><b>Damage to physical assets</b> – natural disasters, terrorism, vandalism (flooded trading floor).</li>
+<li><b>Business disruption and system failures</b> – IT/system failures, outages (core banking down for a day).</li>
+<li><b>Execution, delivery and process management</b> – failed transaction processing or process management with counterparties and vendors (wrong payment amount, documentation errors).</li></ol></div>
+<h4>中文理解</h4><p class="zh">記憶：<b>內盜、外盜、僱傭、客戶、實物、系統、執行</b>（2 fraud + 5 others）。</p>
+<details class="ref"><summary>📄 Exam Preparation 原文對照 (reference)</summary><div class="refbody"><ol type="1">
+<li><p><strong>Internal Fraud:</strong> Acts involving at least one
+internal party of a business entity with the intent to cause a loss, to
+misappropriate assets, or to evade the law.</p></li>
+<li><p><strong>External Fraud:</strong> Acts by a third party that
+result in a loss.</p></li>
+<li><p><strong>Employment Practices and Workplace Safety:</strong> Acts
+inconsistent with employment, health, or safety laws or agreements, or
+the failure to meet the obligations to employees or to the occupational
+health and safety of employees.</p></li>
+<li><p><strong>Clients, Products, and Business Practices:</strong>
+Intentional or unintentional breach of the duty to specific clients
+(including fiduciary and suitability requirements), or the nature or
+design of a product.</p></li>
+<li><p><strong>Damage to Physical Assets:</strong> Loss resulting from
+loss or damage to physical assets from natural disaster or other
+events.</p></li>
+<li><p><strong>Business Disruption and System Failures:</strong>
+Disruption of business or system failures.</p></li>
+<li><p><strong>Execution, Delivery, and Process Management:</strong>
+Failure to perform a transaction, process, or maintain records, or
+failure to meet regulatory requirements, in dealing with counterparties
+and other third parties.</p></li>
+</ol>
+<p>Examples: (1) Trader Kerviel’s unauthorised trades causing USD 7bn
+loss. (2) Robbery or Madoff-style fraud. (3) Discrimination lawsuit by
+staff. (4) Selling unsuitable investment products to elderly clients.
+(5) Trading floor damaged by flood. (6) Core banking system down for a
+day. (7) A settlement clerk enters the wrong amount and the payment
+fails.</p></div></details><label class="okc"><input type="checkbox" data-q="29">已掌握</label></div></details>
+</section>
+
+<!-- ======================= QUIZ ======================= -->
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0 16px}
+.btn{min-height:44px;padding:8px 14px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:600 15px Inter,"Noto Sans HK",sans-serif;cursor:pointer}
+.btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input.search{font-size:16px;padding:10px 12px;width:min(100%,420px);border:1px solid var(--rule);background:var(--bg);color:var(--ink)}
+.gl{display:grid;gap:0}.gl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:12px;border-bottom:1px solid var(--rule);padding:8px 0}
+.gl b{font-weight:600}.gl small{color:var(--mut);white-space:nowrap}
+@media(max-width:600px){.gl div{grid-template-columns:1fr}}
+</style>
+<section class="pane band" id="p-quiz">
+<h2>29 題自測</h2>
+<p>先看題目自己默寫要點，再點開對答案。勾選"已掌握"後會在總覽裏變綠。</p>
+<div class="tools"><button class="btn on" data-f="all">全部</button><button class="btn" data-f="todo">只看未掌握</button><button class="btn" id="openAll">全部展開</button><button class="btn" id="closeAll">全部收起</button><button class="btn" id="reset">清空勾選</button></div>
+<div id="qlist"></div>
+</section>
+
+<section class="pane band" id="p-gloss">
+<h2>術語表（English → 中文）</h2>
+<p>匯總了每章的專業名詞，可以搜索英文或中文。</p>
+<input class="search" id="gs" type="search" placeholder="搜索，例如 LGD、流動性、margin" aria-label="搜索術語">
+<p id="gc" style="color:var(--mut)"></p>
+<div class="gl" id="gl"></div>
+</section>
+</main>
+
+<style>footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px}</style>
+<footer class="band">網頁提供繁體（香港）與簡體兩個版本，英文內容兩邊相同。資料來源：RMSC6003 Lesson 1–4, 6–10 課件（2026-27），Potential questions 2026-27 (final)，RMSC6003 Exam Preparation，Lesson 6 筆記。答案卡中的英文為根據課件整理的參考答案；"Exam Preparation 原文對照"為組員整理的溫習文件原文。</footer>
+
+<script>
+{
+document.documentElement.classList.add('js');
+const KEY='rmsc6003-mastered';
+let done={};try{done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(done))}catch(e){}};
+const chapters=[['w1','W1 Foundations','風險概念、銀行為何特殊'],['w2','W2 Banking & ERM','會計、ERM、GRI、CRO'],['w3','W3 Credit Ratings','ECL、評級、評級機構'],['w4','W4 Underwriting & Monitoring','結構設計、DSCR、CDS、IFRS 9'],['w6','W6 Markets & Products','衍生品、監管、CCP'],['w7','W7 Market Risk','Value chain、VaR、FRTB'],['w8','W8 CCR & CVA','敞口、CVA、netting/margin'],['w9','W9 Liquidity & IRR','LCR/NSFR、CFP、IRRBB'],['w10','W10 Op Risk & Capital','操作風險、Basel III 資本']];
+const qs=[...document.querySelectorAll('details.q[id]')].sort((a,b)=>+a.id.slice(1)-+b.id.slice(1));
+const qch={};qs.forEach(q=>{qch[q.id]=q.closest('.pane').id.slice(2)});
+/* map */
+const map=document.getElementById('map');
+map.innerHTML=chapters.map(([id,t,s])=>{const list=qs.filter(q=>qch[q.id]===id||(id==='w2'&&q.id==='q1'));return `<div class="mrow"><a class="ch" href="#${id}">${t}<span>${s}</span></a><div class="chips">${list.length?list.map(q=>`<a class="chip" data-q="${q.id.slice(1)}" href="#${q.id}">${q.id.toUpperCase()} ${q.querySelector('.qt').textContent.replace(/\?$/,'').slice(0,38)}${q.querySelector('.qt').textContent.length>38?'…':''}</a>`).join(''):'<span style="color:var(--mut);font-size:14px">無直接考題，是 Q1/Q17 的背景</span>'}</div></div>`}).join('');
+/* quiz list: clones */
+const ql=document.getElementById('qlist');
+qs.forEach(q=>{const c=q.cloneNode(true);c.removeAttribute('id');c.dataset.n=q.id.slice(1);c.removeAttribute('open');ql.appendChild(c)});
+/* glossary */
+const gl=document.getElementById('gl'),items=[];
+document.querySelectorAll('table.terms').forEach(t=>{const ch=t.closest('.pane').querySelector('h2').textContent.split('·')[0].trim();t.querySelectorAll('tbody tr').forEach(r=>{items.push([r.cells[0].textContent,r.cells[1].textContent,ch])})});
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const renderG=f=>{const v=f.trim().toLowerCase();const r=items.filter(i=>!v||(i[0]+i[1]).toLowerCase().includes(v));gl.innerHTML=r.map(i=>`<div><b>${esc(i[0])}</b><span>${esc(i[1])}</span><small>${i[2]}</small></div>`).join('');document.getElementById('gc').textContent=`${r.length} / ${items.length} 個術語`};
+renderG('');document.getElementById('gs').addEventListener('input',e=>renderG(e.target.value));
+/* mastered sync */
+const sync=()=>{const n=Object.keys(done).filter(k=>done[k]).length;document.getElementById('pt').textContent=`已掌握 ${n} / 29`;document.getElementById('pb').style.width=(n/29*100)+'%';
+document.querySelectorAll('input[data-q]').forEach(i=>{i.checked=!!done[i.dataset.q]});
+document.querySelectorAll('details.q').forEach(d=>{const n=d.id?d.id.slice(1):d.dataset.n;d.classList.toggle('mast',!!done[n]);d.querySelector('.qs').textContent=done[n]?'已掌握':''});
+document.querySelectorAll('.chip[data-q]').forEach(c=>c.classList.toggle('done',!!done[c.dataset.q]));filt()};
+let mode='all';
+const filt=()=>{ql.querySelectorAll('details').forEach(d=>{d.style.display=(mode==='todo'&&done[d.dataset.n])?'none':''})};
+document.addEventListener('change',e=>{if(e.target.matches('input[data-q]')){done[e.target.dataset.q]=e.target.checked;save();sync()}});
+document.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',()=>{mode=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));filt()}));
+document.getElementById('openAll').onclick=()=>ql.querySelectorAll('details').forEach(d=>d.open=true);
+document.getElementById('closeAll').onclick=()=>ql.querySelectorAll('details').forEach(d=>d.open=false);
+document.getElementById('reset').onclick=()=>{done={};save();sync()};
+/* ECL calc */
+const cE=document.getElementById('cE'),cP=document.getElementById('cP'),cL=document.getElementById('cL');
+const calc=()=>{const e=+cE.value||0,p=+cP.value||0,l=+cL.value||0,v=e*p/100*l/100;document.getElementById('cOut').textContent='ECL = '+v.toLocaleString(undefined,{maximumFractionDigits:2});document.getElementById('cTxt').textContent=`${e.toLocaleString()} × ${p}% × ${l}%：平均每 100 個這樣的借款人有 ${p} 個違約，每個違約損失 ${(e*l/100).toLocaleString()}。`};
+[cE,cP,cL].forEach(i=>i.addEventListener('input',calc));calc();
+/* routing */
+const panes=[...document.querySelectorAll('.pane')],tabs=[...document.querySelectorAll('#tabs a')];
+const show=()=>{const h=location.hash.slice(1)||'overview';let pane=document.getElementById('p-'+h),target=null;
+if(!pane){target=document.getElementById(h);pane=target?target.closest('.pane'):null}
+if(!pane)pane=document.getElementById('p-overview');
+panes.forEach(p=>p.classList.toggle('on',p===pane));tabs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+pane.id.slice(2)));
+const act=tabs.find(a=>a.classList.contains('on'));if(act)act.scrollIntoView({block:'nearest',inline:'nearest'});
+if(target){if(target.tagName==='DETAILS')target.open=true;setTimeout(()=>target.scrollIntoView({block:'start'}),0)}else setTimeout(()=>window.scrollTo(0,0),0)};
+addEventListener('hashchange',show);show();sync();
+const cur=document.documentElement.lang==='zh-Hant-HK'?'lgTC':'lgSC';document.getElementById(cur).classList.add('cur');
+['lgTC','lgSC'].forEach(id=>document.getElementById(id).addEventListener('click',e=>{e.preventDefault();location.href=e.currentTarget.getAttribute('href')+location.hash}));
+}
+</script>
+</body>
+</html>
